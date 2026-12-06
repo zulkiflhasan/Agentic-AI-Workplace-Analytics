@@ -1,0 +1,23 @@
+field,type,description,notes
+Record_ID,object,Record ID,Units/scale not independently documented; see PBL and cleaning log
+Year,int64,Year,Units/scale not independently documented; see PBL and cleaning log
+Country,object,Country,Units/scale not independently documented; see PBL and cleaning log
+Industry,object,Industry,Units/scale not independently documented; see PBL and cleaning log
+Company_Size,object,Company Size,Units/scale not independently documented; see PBL and cleaning log
+Job_Role,object,Job Role,Units/scale not independently documented; see PBL and cleaning log
+Age_Group,object,Age Group,Units/scale not independently documented; see PBL and cleaning log
+AI_Agent_Usage,object,AI Agent Usage,Units/scale not independently documented; see PBL and cleaning log
+AI_Agent_Type,object,AI Agent Type,Units/scale not independently documented; see PBL and cleaning log
+Tasks_Automated,float64,Tasks Automated,Units/scale not independently documented; see PBL and cleaning log
+Hours_Saved_Per_Week,float64,Hours Saved Per Week,Units/scale not independently documented; see PBL and cleaning log
+Productivity_Change_Percent,float64,Productivity Change Percent,Units/scale not independently documented; see PBL and cleaning log
+AI_Skill_Level,object,AI Skill Level,Units/scale not independently documented; see PBL and cleaning log
+Training_Hours,float64,Training Hours,Units/scale not independently documented; see PBL and cleaning log
+Monthly_AI_Cost,float64,Monthly AI Cost,Units/scale not independently documented; see PBL and cleaning log
+Job_Satisfaction,float64,Job Satisfaction,Units/scale not independently documented; see PBL and cleaning log
+Workload_Level,object,Workload Level,Units/scale not independently documented; see PBL and cleaning log
+Trust_in_AI,float64,Trust in AI,Units/scale not independently documented; see PBL and cleaning log
+Human_AI_Collaboration,object,Human AI Collaboration,Units/scale not independently documented; see PBL and cleaning log
+Error_Rate,float64,Error Rate,Units/scale not independently documented; see PBL and cleaning log
+Job_Risk_Level,object,Job Risk Level,Units/scale not independently documented; see PBL and cleaning log
+Overall_AI_Impact,object,Overall AI Impact,Units/scale not independently documented; see PBL and cleaning log
