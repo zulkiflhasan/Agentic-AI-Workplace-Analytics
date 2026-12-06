@@ -1,0 +1,526 @@
+<PARSED TEXT FOR SHEET: 1 / 1 TABS
+TAB NAME: cleaned.csv>
+index,Record_ID,Year,Country,Industry,Company_Size,Job_Role,Age_Group,AI_Agent_Usage,AI_Agent_Type,Tasks_Automated,Hours_Saved_Per_Week,Productivity_Change_Percent,AI_Skill_Level,Training_Hours,Monthly_AI_Cost,Job_Satisfaction,Workload_Level,Trust_in_AI,Human_AI_Collaboration,Error_Rate,Job_Risk_Level,Overall_AI_Impact
+0,AIW-0001,2025,france,finance & banking,enterprise (1000+),sales representative,35-44,high,workflow automation agent,43.0,8.4,91.6,intermediate,15.0,44.39,7.0,moderate,6.0,high,7.0,moderate,positive
+1,AIW-0002,2025,germany,energy & utilities,medium (51-250),software engineer,45-54,very high,coding agent,31.0,9.0,8.1,intermediate,2.0,161.8,8.0,low,7.0,high,5.4,very high,positive
+2,AIW-0003,2025,germany,logistics & supply chain,enterprise (1000+),legal & compliance officer,55+,low,data processing agent,6.0,0.6,-11.2,beginner,25.0,41.8,10.0,moderate,6.0,moderate,6.7,low,positive
+3,AIW-0004,2025,france,logistics & supply chain,enterprise (1000+),legal & compliance officer,35-44,high,content generation agent,16.0,,5.9,advanced,59.0,42.4,5.0,high,6.0,high,8.2,moderate,neutral
+4,AIW-0005,2024,india,finance & banking,enterprise (1000+),hr specialist,25-34,high,scheduling & admin agent,23.0,6.5,-8.4,intermediate,0.0,27.01,,moderate,5.0,moderate,9.6,moderate,neutral
+5,AIW-0006,2025,united arab emirates,consulting & professional services,enterprise (1000+),customer support agent,25-34,moderate,customer service agent,15.0,1.9,1.6,intermediate,25.0,45.59,8.0,high,6.0,high,6.5,very high,neutral
+6,AIW-0007,2026,india,manufacturing,enterprise (1000+),financial analyst,25-34,moderate,research & analysis agent,14.0,1.1,9.6,beginner,29.0,56.42,7.0,moderate,5.0,low,8.9,high,positive
+7,AIW-0008,2026,netherlands,healthcare,medium (51-250),product manager,25-34,very high,multi-agent system,70.0,17.2,28.8,advanced,7.0,146.96,9.0,moderate,7.0,high,8.6,very high,highly positive
+8,AIW-0009,2026,united states,finance & banking,medium (51-250),marketing specialist,18-24,high,data processing agent,111.0,4.2,19.4,advanced,5.0,106.39,7.0,high,7.0,high,9.2,moderate,positive
+9,AIW-0010,2025,australia,healthcare,medium (51-250),software engineer,35-44,high,coding agent,16.0,2.5,11.3,advanced,0.0,94.77,6.0,high,5.0,moderate,11.3,very high,neutral
+10,AIW-0011,2024,brazil,technology,large (251-1000),software engineer,25-34,high,coding agent,16.0,3.5,8.3,beginner,41.0,174.04,6.0,high,4.0,low,11.5,low,positive
+11,AIW-0012,2026,singapore,government & public sector,small (1-50),operations manager,35-44,low,multi-agent system,5.0,1.0,19.9,beginner,33.0,29.89,7.0,high,6.0,moderate,5.8,high,neutral
+12,AIW-0013,2026,united states,telecommunications,small (1-50),hr specialist,25-34,very high,workflow automation agent,150.0,26.0,31.0,advanced,14.0,118.18,9.0,low,7.0,excellent,4.4,low,highly positive
+13,AIW-0014,2024,australia,technology,medium (51-250),software engineer,45-54,low,coding agent,2.0,1.0,6.0,beginner,3.0,31.61,7.0,moderate,4.0,moderate,11.9,low,positive
+14,AIW-0015,2026,united states,logistics & supply chain,large (251-1000),project manager,45-54,high,workflow automation agent,109.0,14.9,26.0,advanced,13.0,103.16,8.0,moderate,7.0,high,5.3,low,highly positive
+15,AIW-0016,2024,france,technology,medium (51-250),software engineer,,low,coding agent,7.0,1.8,-1.2,beginner,5.0,26.16,5.0,moderate,3.0,low,10.1,low,neutral
+16,AIW-0017,2024,mexico,education,large (251-1000),software engineer,45-54,low,coding agent,3.0,0.6,-3.4,intermediate,5.0,21.89,5.0,high,7.0,moderate,7.2,moderate,neutral
+17,AIW-0018,2025,canada,consulting & professional services,medium (51-250),content writer / editor,35-44,high,content generation agent,30.0,5.5,6.4,intermediate,9.0,46.11,6.0,high,6.0,high,7.6,very high,neutral
+18,AIW-0019,2024,germany,consulting & professional services,medium (51-250),sales representative,45-54,low,content generation agent,4.0,0.7,-4.2,beginner,6.0,11.95,5.0,low,4.0,moderate,8.7,low,neutral
+19,AIW-0020,2024,pakistan,energy & utilities,enterprise (1000+),customer support agent,25-34,low,customer service agent,5.0,1.0,-19.4,beginner,0.0,20.71,7.0,moderate,5.0,low,7.5,moderate,neutral
+20,AIW-0021,2026,united states,technology,large (251-1000),project manager,25-34,very high,research & analysis agent,143.0,26.0,64.9,advanced,36.0,156.65,10.0,moderate,9.0,excellent,5.4,low,highly positive
+21,AIW-0022,2025,india,healthcare,large (251-1000),healthcare administrator,45-54,no usage,no agent,0.0,0.0,-7.0,intermediate,1.0,0.0,9.0,moderate,3.0,low,,low,positive
+22,AIW-0023,2025,pakistan,healthcare,medium (51-250),software engineer,45-54,moderate,workflow automation agent,10.0,3.2,14.6,beginner,12.0,43.73,5.0,very high,5.0,low,7.2,low,positive
+23,AIW-0024,2025,brazil,healthcare,small (1-50),project manager,35-44,moderate,scheduling & admin agent,28.0,5.2,7.7,intermediate,17.0,18.2,8.0,low,6.0,high,4.3,low,highly positive
+24,AIW-0025,2026,united states,consulting & professional services,enterprise (1000+),administrative assistant,45-54,high,multi-agent system,39.0,2.5,4.8,beginner,20.0,197.86,8.0,high,5.0,moderate,12.1,high,positive
+25,AIW-0026,2024,mexico,technology,small (1-50),customer support agent,25-34,high,content generation agent,27.0,3.9,0.8,intermediate,,61.31,5.0,high,,moderate,10.5,moderate,neutral
+26,AIW-0027,2025,united states,finance & banking,small (1-50),software engineer,35-44,moderate,coding agent,18.0,9.9,8.1,advanced,3.0,48.19,5.0,moderate,7.0,high,5.5,moderate,positive
+27,AIW-0028,2026,brazil,logistics & supply chain,medium (51-250),marketing specialist,45-54,moderate,multi-agent system,17.0,4.0,-5.6,advanced,46.0,116.24,6.0,high,6.0,high,6.6,high,negative
+28,AIW-0029,2026,canada,healthcare,enterprise (1000+),customer support agent,35-44,high,customer service agent,107.0,7.5,7.1,advanced,86.0,44.89,7.0,moderate,7.0,excellent,6.2,moderate,positive
+29,AIW-0030,2025,canada,finance & banking,enterprise (1000+),customer support agent,35-44,high,multi-agent system,29.0,5.9,18.9,intermediate,3.0,112.97,6.0,very high,5.0,moderate,8.7,moderate,negative
+30,AIW-0031,2026,nigeria,manufacturing,medium (51-250),financial analyst,35-44,moderate,data processing agent,23.0,7.7,16.2,advanced,22.0,41.21,5.0,high,5.0,moderate,6.8,high,positive
+31,AIW-0032,2025,netherlands,government & public sector,enterprise (1000+),software engineer,35-44,moderate,coding agent,8.0,2.1,3.7,advanced,25.0,41.09,9.0,moderate,6.0,high,5.3,low,highly positive
+32,AIW-0033,2025,united states,education,small (1-50),data analyst,18-24,moderate,research & analysis agent,6.0,2.2,15.4,advanced,0.0,28.61,10.0,moderate,8.0,high,7.9,moderate,highly positive
+33,AIW-0034,2026,united kingdom,finance & banking,large (251-1000),software engineer,35-44,high,multi-agent system,62.0,26.0,33.7,advanced,35.0,179.86,8.0,high,8.0,high,8.6,moderate,highly positive
+34,AIW-0035,2026,australia,technology,large (251-1000),software engineer,45-54,high,coding agent,13.0,4.5,6.0,intermediate,20.0,103.68,5.0,moderate,4.0,moderate,11.2,very high,neutral
+35,AIW-0036,2025,pakistan,telecommunications,medium (51-250),sales representative,35-44,low,research & analysis agent,2.0,0.5,-7.7,beginner,8.0,27.63,8.0,moderate,6.0,moderate,9.6,high,neutral
+36,AIW-0037,2026,france,technology,medium (51-250),marketing specialist,45-54,high,content generation agent,20.0,,7.4,intermediate,30.0,67.05,4.0,very high,7.0,high,,moderate,neutral
+37,AIW-0038,2025,singapore,manufacturing,enterprise (1000+),sales representative,35-44,very high,content generation agent,,12.4,11.6,advanced,30.0,101.6,10.0,moderate,6.0,high,8.1,high,positive
+38,AIW-0039,2026,nigeria,education,large (251-1000),teacher / trainer,25-34,moderate,research & analysis agent,11.0,3.9,-3.5,advanced,16.0,15.98,10.0,moderate,5.0,high,17.2,low,neutral
+39,AIW-0040,2025,india,healthcare,large (251-1000),financial analyst,25-34,low,research & analysis agent,7.0,3.1,-5.3,beginner,1.0,16.76,6.0,moderate,5.0,low,10.5,moderate,neutral
+40,AIW-0041,2024,india,healthcare,enterprise (1000+),software engineer,25-34,very high,coding agent,39.0,11.9,21.1,expert,40.0,213.41,10.0,high,9.0,excellent,4.3,low,highly positive
+41,AIW-0042,2025,united states,finance & banking,medium (51-250),healthcare administrator,45-54,moderate,data processing agent,31.0,2.9,-9.7,intermediate,45.0,40.42,6.0,moderate,7.0,high,4.7,low,positive
+42,AIW-0043,2024,united states,logistics & supply chain,medium (51-250),project manager,55+,moderate,workflow automation agent,32.0,2.2,10.7,beginner,16.0,73.34,6.0,moderate,6.0,moderate,9.4,moderate,positive
+43,AIW-0044,2026,pakistan,energy & utilities,small (1-50),customer support agent,25-34,low,customer service agent,9.0,1.2,24.4,advanced,10.0,13.3,6.0,moderate,8.0,moderate,4.5,high,positive
+44,AIW-0045,2026,canada,education,enterprise (1000+),teacher / trainer,55+,low,research & analysis agent,5.0,1.0,8.7,intermediate,20.0,15.92,8.0,moderate,6.0,moderate,5.2,low,positive
+45,AIW-0046,2025,pakistan,technology,medium (51-250),hr specialist,45-54,low,content generation agent,3.0,1.4,-19.4,beginner,13.0,15.87,3.0,very high,,low,16.9,high,negative
+46,AIW-0047,2024,australia,logistics & supply chain,medium (51-250),product manager,25-34,moderate,research & analysis agent,,1.3,-1.7,intermediate,10.0,49.36,8.0,low,6.0,moderate,8.2,low,positive
+47,AIW-0048,2025,united states,technology,large (251-1000),data analyst,45-54,high,research & analysis agent,36.0,32.2,6.3,advanced,23.0,103.23,,high,7.0,low,10.2,high,neutral
+48,AIW-0049,2025,singapore,retail & e-commerce,enterprise (1000+),administrative assistant,45-54,very high,scheduling & admin agent,55.0,8.1,21.9,advanced,25.0,58.74,7.0,moderate,5.0,high,7.5,high,positive
+49,AIW-0050,2024,germany,technology,large (251-1000),software engineer,35-44,high,coding agent,8.0,2.2,2.7,advanced,21.0,203.08,7.0,high,7.0,moderate,7.1,high,positive
+50,AIW-0051,2026,united states,technology,medium (51-250),customer support agent,18-24,very high,multi-agent system,150.0,26.0,53.3,expert,17.0,164.44,9.0,high,7.0,high,6.8,high,highly positive
+51,AIW-0052,2024,canada,finance & banking,large (251-1000),hr specialist,25-34,moderate,content generation agent,55.0,11.9,19.7,intermediate,26.0,38.8,8.0,moderate,7.0,moderate,7.4,low,highly positive
+52,AIW-0053,2025,singapore,finance & banking,medium (51-250),software engineer,35-44,very high,workflow automation agent,48.0,10.4,15.8,expert,11.0,147.63,9.0,low,5.0,high,6.5,moderate,positive
+53,AIW-0054,2026,australia,finance & banking,small (1-50),marketing specialist,35-44,moderate,multi-agent system,20.0,3.8,17.7,advanced,40.0,72.26,10.0,moderate,8.0,high,4.1,moderate,highly positive
+54,AIW-0055,2026,united states,finance & banking,small (1-50),customer support agent,35-44,moderate,multi-agent system,33.0,7.8,17.0,intermediate,0.0,64.78,7.0,low,6.0,high,4.5,very high,highly positive
+55,AIW-0056,2025,united states,finance & banking,medium (51-250),customer support agent,18-24,high,workflow automation agent,84.0,21.1,25.1,expert,36.0,62.45,10.0,high,5.0,high,6.3,low,highly positive
+56,AIW-0057,2026,india,technology,medium (51-250),software engineer,18-24,high,research & analysis agent,10.0,2.4,-1.2,expert,48.0,68.35,10.0,moderate,7.0,excellent,3.5,low,positive
+57,AIW-0058,2026,germany,technology,medium (51-250),data analyst,55+,high,coding agent,22.0,3.0,28.2,advanced,36.0,67.66,6.0,moderate,,high,2.7,high,positive
+58,AIW-0059,2024,united kingdom,government & public sector,large (251-1000),content writer / editor,,low,content generation agent,5.0,1.2,-9.0,beginner,0.0,12.9,5.0,high,2.0,low,28.0,high,negative
+59,AIW-0060,2024,united kingdom,technology,large (251-1000),financial analyst,45-54,low,research & analysis agent,5.0,1.4,-3.0,beginner,,23.23,7.0,moderate,6.0,moderate,6.6,moderate,neutral
+60,AIW-0061,2025,australia,manufacturing,medium (51-250),customer support agent,18-24,moderate,customer service agent,12.0,1.4,1.8,beginner,6.0,24.2,,moderate,5.0,low,9.3,moderate,neutral
+61,AIW-0062,2025,india,retail & e-commerce,enterprise (1000+),marketing specialist,35-44,high,research & analysis agent,52.0,8.3,10.4,expert,58.0,68.4,7.0,moderate,8.0,high,5.8,low,positive
+62,AIW-0063,2025,singapore,healthcare,large (251-1000),healthcare administrator,45-54,low,multi-agent system,6.0,1.2,12.5,intermediate,12.0,38.39,8.0,high,6.0,moderate,18.0,low,positive
+63,AIW-0064,2025,united states,retail & e-commerce,small (1-50),administrative assistant,45-54,low,workflow automation agent,9.0,2.3,8.2,beginner,15.0,5.12,6.0,high,7.0,moderate,13.1,high,positive
+64,AIW-0065,2026,singapore,finance & banking,enterprise (1000+),financial analyst,25-34,very high,multi-agent system,70.0,13.2,22.6,advanced,20.0,215.32,6.0,very high,7.0,excellent,13.2,very high,neutral
+65,AIW-0066,2024,germany,energy & utilities,large (251-1000),hr specialist,25-34,low,workflow automation agent,6.0,0.6,-15.3,beginner,14.0,22.57,6.0,low,3.0,low,13.5,low,positive
+66,AIW-0067,2025,united states,education,large (251-1000),sales representative,25-34,moderate,research & analysis agent,19.0,5.1,7.0,beginner,4.0,60.09,8.0,moderate,4.0,moderate,8.8,moderate,positive
+67,AIW-0068,2024,brazil,healthcare,small (1-50),marketing specialist,35-44,low,research & analysis agent,3.0,1.1,10.5,beginner,2.0,15.17,6.0,high,5.0,low,9.5,high,positive
+68,AIW-0069,2025,united states,finance & banking,large (251-1000),legal & compliance officer,35-44,high,research & analysis agent,47.0,12.1,24.0,intermediate,24.0,47.79,9.0,high,6.0,moderate,8.0,moderate,positive
+69,AIW-0070,2025,singapore,healthcare,medium (51-250),sales representative,25-34,moderate,content generation agent,23.0,1.7,-9.8,beginner,11.0,22.19,4.0,high,4.0,low,11.1,moderate,neutral
+70,AIW-0071,2026,canada,technology,large (251-1000),sales representative,55+,high,customer service agent,35.0,2.6,12.1,beginner,11.0,53.67,7.0,moderate,5.0,moderate,13.7,high,positive
+71,AIW-0072,2025,united arab emirates,finance & banking,small (1-50),teacher / trainer,35-44,low,scheduling & admin agent,13.0,1.4,15.3,intermediate,16.0,29.91,7.0,low,6.0,high,4.1,low,positive
+72,AIW-0073,2025,united states,logistics & supply chain,small (1-50),operations manager,45-54,low,data processing agent,5.0,3.4,6.7,beginner,10.0,11.01,5.0,high,5.0,low,6.5,moderate,neutral
+73,AIW-0074,2026,united kingdom,education,medium (51-250),content writer / editor,35-44,high,content generation agent,64.0,16.1,5.9,intermediate,17.0,58.35,8.0,low,5.0,high,12.7,high,positive
+74,AIW-0075,2025,india,education,large (251-1000),content writer / editor,25-34,very high,content generation agent,36.0,3.1,-8.9,intermediate,6.0,133.25,7.0,high,5.0,moderate,9.8,very high,neutral
+75,AIW-0076,2024,canada,finance & banking,large (251-1000),marketing specialist,35-44,very high,research & analysis agent,42.0,13.4,18.6,intermediate,5.0,155.6,9.0,low,5.0,high,8.3,high,highly positive
+76,AIW-0077,2026,canada,manufacturing,small (1-50),marketing specialist,45-54,high,content generation agent,41.0,9.0,6.2,intermediate,3.0,46.31,7.0,high,6.0,high,5.6,high,positive
+77,AIW-0078,2026,india,retail & e-commerce,medium (51-250),software engineer,25-34,high,coding agent,21.0,10.0,27.8,advanced,19.0,172.57,7.0,moderate,8.0,high,4.8,low,highly positive
+78,AIW-0079,2024,canada,technology,enterprise (1000+),software engineer,45-54,moderate,data processing agent,16.0,5.5,18.9,intermediate,16.0,25.61,6.0,moderate,5.0,high,7.7,low,highly positive
+79,AIW-0080,2026,india,energy & utilities,enterprise (1000+),software engineer,25-34,very high,coding agent,44.0,10.9,34.8,expert,33.0,211.13,9.0,high,9.0,excellent,2.2,low,highly positive
+80,AIW-0081,2024,india,finance & banking,medium (51-250),marketing specialist,25-34,high,content generation agent,20.0,4.6,6.1,intermediate,14.0,43.21,7.0,moderate,7.0,moderate,6.9,moderate,positive
+81,AIW-0082,2025,south africa,telecommunications,medium (51-250),marketing specialist,35-44,moderate,research & analysis agent,23.0,10.1,12.4,advanced,43.0,15.25,8.0,moderate,7.0,moderate,6.8,low,highly positive
+82,AIW-0083,2024,india,energy & utilities,small (1-50),financial analyst,45-54,low,data processing agent,17.0,1.2,4.1,intermediate,6.0,30.73,9.0,low,6.0,low,5.5,low,positive
+83,AIW-0084,2026,united states,retail & e-commerce,enterprise (1000+),teacher / trainer,35-44,high,content generation agent,27.0,4.5,8.8,advanced,34.0,88.23,6.0,moderate,7.0,excellent,7.3,low,neutral
+84,AIW-0085,2025,united states,finance & banking,medium (51-250),sales representative,25-34,moderate,research & analysis agent,28.0,8.8,22.3,intermediate,27.0,20.54,4.0,low,6.0,moderate,9.7,moderate,positive
+85,AIW-0086,2026,united states,healthcare,enterprise (1000+),software engineer,45-54,moderate,coding agent,7.0,3.3,-0.4,intermediate,18.0,107.57,7.0,moderate,7.0,moderate,7.2,moderate,positive
+86,AIW-0087,2025,brazil,technology,large (251-1000),content writer / editor,35-44,moderate,content generation agent,12.0,2.5,5.1,intermediate,7.0,46.31,,high,3.0,moderate,13.9,moderate,positive
+87,AIW-0088,2025,united states,telecommunications,medium (51-250),financial analyst,25-34,very high,data processing agent,63.0,3.8,9.4,advanced,10.0,85.1,9.0,low,5.0,high,9.0,low,highly positive
+88,AIW-0089,2024,united states,energy & utilities,small (1-50),operations manager,18-24,no usage,no agent,0.0,0.0,-6.0,beginner,0.0,0.0,6.0,moderate,3.0,low,,moderate,positive
+89,AIW-0090,2026,canada,technology,medium (51-250),marketing specialist,55+,high,content generation agent,23.0,4.3,1.1,intermediate,26.0,98.5,5.0,moderate,4.0,moderate,8.3,high,neutral
+90,AIW-0091,2026,singapore,finance & banking,small (1-50),software engineer,55+,very high,coding agent,35.0,6.3,18.3,expert,,59.32,7.0,high,,excellent,4.2,moderate,highly positive
+91,AIW-0092,2025,india,manufacturing,medium (51-250),customer support agent,45-54,high,customer service agent,40.0,8.5,16.1,advanced,38.0,154.48,6.0,high,7.0,high,6.2,moderate,positive
+92,AIW-0093,2026,mexico,education,large (251-1000),sales representative,25-34,high,content generation agent,28.0,6.3,13.2,advanced,22.0,35.08,7.0,high,6.0,excellent,8.2,high,neutral
+93,AIW-0094,2026,singapore,consulting & professional services,medium (51-250),administrative assistant,35-44,very high,multi-agent system,88.0,22.7,31.8,advanced,24.0,240.92,8.0,moderate,7.0,excellent,7.5,high,positive
+94,AIW-0095,2025,canada,consulting & professional services,enterprise (1000+),customer support agent,45-54,very high,customer service agent,27.0,4.3,12.2,advanced,,90.1,7.0,very high,6.0,high,7.2,moderate,positive
+95,AIW-0096,2026,pakistan,finance & banking,large (251-1000),customer support agent,35-44,high,multi-agent system,20.0,6.3,16.9,,28.0,99.96,6.0,moderate,5.0,moderate,9.6,moderate,positive
+96,AIW-0097,2025,united kingdom,healthcare,enterprise (1000+),data analyst,25-34,moderate,research & analysis agent,10.0,2.9,6.7,intermediate,11.0,32.74,4.0,high,6.0,moderate,15.2,moderate,neutral
+97,AIW-0098,2025,germany,consulting & professional services,large (251-1000),marketing specialist,25-34,high,content generation agent,77.0,21.2,20.6,advanced,28.0,41.9,8.0,moderate,6.0,excellent,11.8,low,positive
+98,AIW-0099,2025,japan,technology,small (1-50),project manager,35-44,high,workflow automation agent,44.0,5.8,0.3,intermediate,9.0,34.15,6.0,high,,moderate,7.2,moderate,negative
+99,AIW-0100,2026,united kingdom,healthcare,enterprise (1000+),healthcare administrator,25-34,moderate,multi-agent system,19.0,1.9,13.6,intermediate,0.0,83.16,5.0,high,6.0,high,11.4,high,neutral
+100,AIW-0101,2026,nigeria,consulting & professional services,large (251-1000),software engineer,45-54,very high,coding agent,43.0,9.3,20.1,intermediate,,86.94,5.0,low,7.0,moderate,7.6,high,positive
+101,AIW-0102,2026,france,consulting & professional services,medium (51-250),software engineer,35-44,moderate,workflow automation agent,22.0,3.9,2.1,beginner,12.0,44.38,7.0,low,5.0,moderate,9.7,high,positive
+102,AIW-0103,2025,united kingdom,healthcare,small (1-50),healthcare administrator,25-34,high,multi-agent system,42.0,4.6,-9.5,intermediate,3.0,131.81,4.0,high,6.0,low,13.6,high,negative
+103,AIW-0104,2025,south africa,technology,large (251-1000),operations manager,35-44,moderate,workflow automation agent,27.0,3.0,-5.8,intermediate,36.0,57.48,6.0,high,4.0,moderate,19.8,low,neutral
+104,AIW-0105,2026,united kingdom,telecommunications,large (251-1000),financial analyst,45-54,high,multi-agent system,24.0,18.9,26.4,beginner,17.0,113.02,7.0,high,7.0,moderate,6.9,high,positive
+105,AIW-0106,2026,nigeria,technology,large (251-1000),software engineer,45-54,very high,multi-agent system,63.0,7.5,15.5,advanced,18.0,187.46,7.0,high,6.0,excellent,8.7,moderate,positive
+106,AIW-0107,2025,germany,finance & banking,large (251-1000),customer support agent,45-54,moderate,customer service agent,26.0,2.2,3.7,intermediate,19.0,50.19,4.0,high,7.0,moderate,7.6,high,neutral
+107,AIW-0108,2026,united states,technology,enterprise (1000+),software engineer,45-54,very high,coding agent,30.0,2.1,7.8,intermediate,0.0,168.47,5.0,moderate,7.0,high,4.4,low,positive
+108,AIW-0109,2026,south africa,technology,medium (51-250),administrative assistant,25-34,moderate,scheduling & admin agent,54.0,5.2,26.0,advanced,6.0,23.73,6.0,high,6.0,high,8.5,moderate,positive
+109,AIW-0110,2024,france,retail & e-commerce,large (251-1000),operations manager,45-54,moderate,workflow automation agent,21.0,2.2,5.8,intermediate,5.0,27.89,4.0,very high,4.0,low,13.4,moderate,negative
+110,AIW-0111,2025,united states,technology,large (251-1000),customer support agent,45-54,moderate,customer service agent,38.0,4.2,1.4,advanced,72.0,29.85,7.0,very high,5.0,moderate,16.4,low,neutral
+111,AIW-0112,2025,canada,technology,large (251-1000),software engineer,35-44,high,coding agent,10.0,2.5,-4.5,beginner,12.0,92.34,6.0,high,4.0,moderate,19.7,moderate,negative
+112,AIW-0113,2025,pakistan,technology,large (251-1000),financial analyst,45-54,high,multi-agent system,35.0,12.4,28.8,intermediate,25.0,108.81,7.0,high,5.0,moderate,7.7,very high,positive
+113,AIW-0114,2025,nigeria,retail & e-commerce,enterprise (1000+),hr specialist,45-54,moderate,multi-agent system,29.0,11.1,19.2,intermediate,11.0,232.51,,moderate,6.0,high,7.7,high,positive
+114,AIW-0115,2024,united states,healthcare,small (1-50),software engineer,25-34,moderate,coding agent,8.0,3.6,14.2,beginner,7.0,106.95,9.0,low,5.0,low,5.8,moderate,highly positive
+115,AIW-0116,2026,india,technology,large (251-1000),operations manager,55+,high,workflow automation agent,36.0,3.7,10.5,advanced,7.0,23.78,6.0,moderate,10.0,excellent,5.8,high,positive
+116,AIW-0117,2026,brazil,manufacturing,medium (51-250),software engineer,35-44,high,multi-agent system,119.0,26.0,41.0,expert,28.0,242.25,9.0,moderate,7.0,excellent,8.7,moderate,highly positive
+117,AIW-0118,2026,united states,education,small (1-50),operations manager,25-34,high,multi-agent system,66.0,8.9,2.7,advanced,,122.56,7.0,high,6.0,high,17.6,high,neutral
+118,AIW-0119,2026,france,energy & utilities,large (251-1000),operations manager,35-44,high,data processing agent,112.0,26.0,42.6,expert,71.0,83.71,9.0,low,8.0,high,,low,highly positive
+119,AIW-0120,2025,india,finance & banking,enterprise (1000+),data analyst,55+,moderate,research & analysis agent,8.0,2.8,7.9,intermediate,335.0,157.64,6.0,very high,6.0,moderate,10.9,moderate,positive
+120,AIW-0121,2024,india,telecommunications,large (251-1000),software engineer,25-34,moderate,coding agent,13.0,5.2,12.4,intermediate,0.0,54.12,7.0,low,4.0,moderate,9.7,moderate,highly positive
+121,AIW-0122,2025,germany,consulting & professional services,enterprise (1000+),software engineer,,high,workflow automation agent,39.0,6.7,14.0,intermediate,8.0,82.26,7.0,moderate,5.0,moderate,9.3,moderate,positive
+122,AIW-0123,2026,mexico,education,small (1-50),teacher / trainer,25-34,high,content generation agent,40.0,8.1,14.3,intermediate,25.0,38.59,8.0,moderate,7.0,high,8.7,moderate,positive
+123,AIW-0124,2024,canada,finance & banking,enterprise (1000+),software engineer,45-54,moderate,coding agent,16.0,5.0,-0.5,intermediate,17.0,139.22,6.0,very high,4.0,moderate,8.6,moderate,neutral
+124,AIW-0125,2025,mexico,retail & e-commerce,medium (51-250),marketing specialist,45-54,low,content generation agent,3.0,0.2,-8.1,beginner,12.0,15.2,5.0,very high,3.0,low,17.0,moderate,negative
+125,AIW-0126,2026,south africa,government & public sector,small (1-50),operations manager,25-34,low,scheduling & admin agent,8.0,1.2,10.2,intermediate,22.0,7.37,6.0,high,8.0,moderate,8.2,low,positive
+126,AIW-0127,2026,united states,technology,medium (51-250),financial analyst,45-54,moderate,research & analysis agent,22.0,6.6,9.0,intermediate,39.0,71.16,5.0,very high,8.0,high,6.4,low,positive
+127,AIW-0128,2026,south africa,healthcare,medium (51-250),financial analyst,35-44,low,multi-agent system,15.0,1.9,-4.4,beginner,17.0,28.82,7.0,high,2.0,low,8.3,low,positive
+128,AIW-0129,2026,united states,telecommunications,enterprise (1000+),administrative assistant,25-34,very high,scheduling & admin agent,42.0,8.5,5.3,advanced,24.0,53.06,6.0,moderate,6.0,high,8.8,very high,neutral
+129,AIW-0130,2026,france,technology,small (1-50),software engineer,18-24,high,coding agent,28.0,14.9,34.0,advanced,,59.33,8.0,moderate,6.0,high,3.9,moderate,highly positive
+130,AIW-0131,2024,united states,logistics & supply chain,medium (51-250),software engineer,35-44,low,coding agent,3.0,1.2,13.8,beginner,8.0,18.25,8.0,moderate,4.0,low,6.6,moderate,positive
+131,AIW-0132,2024,india,logistics & supply chain,small (1-50),sales representative,45-54,no usage,no agent,0.0,0.0,3.0,beginner,0.0,0.0,7.0,low,3.0,low,,moderate,positive
+132,AIW-0133,2025,united states,retail & e-commerce,small (1-50),software engineer,25-34,high,coding agent,41.0,15.2,11.8,intermediate,0.0,155.48,10.0,moderate,3.0,moderate,14.5,low,positive
+133,AIW-0134,2025,india,government & public sector,medium (51-250),marketing specialist,25-34,very high,research & analysis agent,33.0,3.2,6.5,intermediate,9.0,205.43,4.0,high,5.0,moderate,14.3,high,neutral
+134,AIW-0135,2025,united states,energy & utilities,medium (51-250),data analyst,25-34,no usage,no agent,0.0,0.0,5.5,beginner,2.0,0.0,7.0,high,3.0,low,,low,neutral
+135,AIW-0136,2024,singapore,logistics & supply chain,enterprise (1000+),data analyst,35-44,very high,research & analysis agent,61.0,9.7,17.8,expert,38.0,144.7,,high,7.0,excellent,7.5,low,highly positive
+136,AIW-0137,2025,united states,consulting & professional services,medium (51-250),project manager,25-34,very high,workflow automation agent,77.0,8.1,6.1,expert,6.0,162.29,7.0,very high,8.0,high,5.8,moderate,positive
+137,AIW-0138,2025,united states,education,large (251-1000),administrative assistant,45-54,high,content generation agent,27.0,12.4,8.7,advanced,16.0,72.43,9.0,low,8.0,high,7.5,very high,positive
+138,AIW-0139,2025,india,finance & banking,enterprise (1000+),software engineer,25-34,very high,coding agent,28.0,11.3,30.9,expert,45.0,145.73,10.0,low,9.0,excellent,7.5,low,highly positive
+139,AIW-0140,2026,india,finance & banking,large (251-1000),sales representative,18-24,very high,content generation agent,55.0,7.7,28.1,advanced,11.0,68.54,7.0,very high,7.0,moderate,16.7,low,positive
+140,AIW-0141,2026,france,education,large (251-1000),teacher / trainer,25-34,moderate,content generation agent,18.0,4.1,1.7,intermediate,0.0,6075.96,3.0,high,7.0,moderate,11.2,high,neutral
+141,AIW-0142,2026,south africa,technology,enterprise (1000+),software engineer,55+,very high,research & analysis agent,42.0,5.2,7.7,advanced,6.0,67.82,8.0,low,5.0,moderate,9.2,moderate,positive
+142,AIW-0143,2025,japan,government & public sector,enterprise (1000+),data analyst,25-34,very high,data processing agent,116.0,26.0,37.5,expert,67.0,107.99,8.0,low,8.0,excellent,6.3,low,highly positive
+143,AIW-0144,2026,canada,manufacturing,large (251-1000),data analyst,25-34,very high,multi-agent system,85.0,26.0,51.7,intermediate,21.0,145.84,8.0,moderate,10.0,moderate,7.6,very high,highly positive
+144,AIW-0145,2026,united kingdom,technology,medium (51-250),financial analyst,25-34,very high,data processing agent,106.0,,46.0,expert,45.0,294.46,9.0,moderate,9.0,excellent,6.1,low,highly positive
+145,AIW-0146,2024,australia,manufacturing,medium (51-250),marketing specialist,25-34,low,content generation agent,5.0,0.8,-5.5,beginner,0.0,7.9,7.0,high,5.0,low,56.0,moderate,neutral
+146,AIW-0147,2026,australia,government & public sector,medium (51-250),financial analyst,45-54,moderate,research & analysis agent,34.0,6.1,8.2,intermediate,8.0,85.73,7.0,moderate,7.0,excellent,6.9,moderate,positive
+147,AIW-0148,2025,united kingdom,healthcare,enterprise (1000+),legal & compliance officer,55+,high,research & analysis agent,27.0,12.8,33.4,intermediate,19.0,159.26,7.0,high,6.0,high,13.2,moderate,highly positive
+148,AIW-0149,2025,germany,consulting & professional services,medium (51-250),marketing specialist,25-34,high,content generation agent,9.0,2.1,-9.3,beginner,18.0,63.78,,moderate,4.0,moderate,8.5,moderate,neutral
+149,AIW-0150,2024,united states,technology,medium (51-250),data analyst,45-54,low,workflow automation agent,5.0,0.7,-5.7,beginner,3.0,20.72,4.0,very high,4.0,low,11.5,high,negative
+150,AIW-0151,2024,india,education,enterprise (1000+),project manager,45-54,no usage,no agent,0.0,0.0,-2.5,intermediate,11.0,0.0,5.0,high,4.0,low,,low,positive
+151,AIW-0152,2026,france,healthcare,small (1-50),healthcare administrator,35-44,moderate,workflow automation agent,11.0,2.7,10.6,intermediate,11.0,37.33,7.0,very high,5.0,moderate,9.5,very high,negative
+152,AIW-0153,2026,india,telecommunications,large (251-1000),product manager,35-44,high,content generation agent,33.0,12.1,6.7,advanced,33.0,72.81,7.0,high,6.0,excellent,7.4,very high,positive
+153,AIW-0154,2026,united states,manufacturing,large (251-1000),financial analyst,25-34,high,multi-agent system,83.0,26.0,43.7,expert,15.0,157.93,10.0,moderate,7.0,excellent,9.6,moderate,highly positive
+154,AIW-0155,2025,germany,logistics & supply chain,large (251-1000),sales representative,55+,high,research & analysis agent,38.0,6.9,4.7,intermediate,28.0,84.43,9.0,moderate,7.0,moderate,9.4,low,positive
+155,AIW-0156,2024,united states,technology,enterprise (1000+),project manager,55+,moderate,workflow automation agent,11.0,2.2,7.6,intermediate,6.0,52.1,4.0,low,3.0,low,13.5,low,neutral
+156,AIW-0157,2025,india,logistics & supply chain,large (251-1000),project manager,45-54,low,multi-agent system,17.0,3.6,13.7,beginner,14.0,109.35,6.0,high,3.0,low,11.9,moderate,neutral
+157,AIW-0158,2024,mexico,consulting & professional services,small (1-50),marketing specialist,55+,moderate,content generation agent,26.0,10.1,-8.5,intermediate,2.0,16.18,4.0,high,4.0,moderate,12.8,moderate,negative
+158,AIW-0159,2025,singapore,logistics & supply chain,large (251-1000),content writer / editor,18-24,moderate,content generation agent,8.0,1.2,-3.5,intermediate,7.0,25.2,6.0,high,6.0,moderate,7.6,high,neutral
+159,AIW-0160,2024,singapore,manufacturing,enterprise (1000+),operations manager,35-44,moderate,research & analysis agent,11.0,2.7,-18.0,beginner,13.0,46.88,6.0,very high,4.0,moderate,12.3,low,neutral
+160,AIW-0161,2026,germany,government & public sector,enterprise (1000+),software engineer,25-34,high,coding agent,15.0,4.3,4.5,advanced,15.0,155.93,6.0,moderate,6.0,high,3.1,moderate,positive
+161,AIW-0162,2025,united states,government & public sector,large (251-1000),legal & compliance officer,35-44,moderate,content generation agent,14.0,1.3,-4.6,intermediate,17.0,3219.23,5.0,moderate,3.0,moderate,20.6,high,negative
+162,AIW-0163,2026,south africa,manufacturing,small (1-50),financial analyst,35-44,high,multi-agent system,38.0,4.5,-1.1,intermediate,4.0,201.58,3.0,high,6.0,moderate,12.2,high,negative
+163,AIW-0164,2024,united kingdom,manufacturing,enterprise (1000+),hr specialist,55+,moderate,workflow automation agent,13.0,4.2,-13.1,beginner,19.0,47.65,5.0,low,5.0,low,10.0,moderate,neutral
+164,AIW-0165,2026,mexico,healthcare,large (251-1000),healthcare administrator,18-24,high,scheduling & admin agent,67.0,12.6,27.7,advanced,8.0,43.05,8.0,high,6.0,high,6.5,low,positive
+165,AIW-0166,2025,india,technology,enterprise (1000+),software engineer,35-44,very high,coding agent,38.0,26.0,39.5,expert,20.0,171.4,7.0,moderate,7.0,high,5.9,moderate,positive
+166,AIW-0167,2024,united kingdom,logistics & supply chain,enterprise (1000+),data analyst,35-44,high,data processing agent,51.0,4.1,-4.1,advanced,41.0,193.6,8.0,high,7.0,high,7.2,moderate,positive
+167,AIW-0168,2025,canada,technology,large (251-1000),financial analyst,55+,moderate,data processing agent,10.0,3.6,5.0,beginner,10.0,132.22,7.0,high,4.0,moderate,6.2,high,positive
+168,AIW-0169,2025,canada,technology,medium (51-250),hr specialist,25-34,high,scheduling & admin agent,14.0,1.6,-2.2,intermediate,26.0,36.7,7.0,high,6.0,high,7.3,high,neutral
+169,AIW-0170,2025,canada,finance & banking,small (1-50),customer support agent,25-34,high,customer service agent,35.0,3.8,1.3,intermediate,9.0,113.05,3.0,high,,moderate,10.7,moderate,negative
+170,AIW-0171,2025,united kingdom,finance & banking,enterprise (1000+),software engineer,35-44,high,coding agent,391.0,0.4,9.5,expert,11.0,244.38,9.0,high,7.0,high,9.9,low,positive
+171,AIW-0172,2026,canada,consulting & professional services,small (1-50),software engineer,35-44,moderate,coding agent,10.0,5.0,22.4,advanced,12.0,58.62,9.0,moderate,7.0,moderate,3.5,low,positive
+172,AIW-0173,2024,united states,technology,medium (51-250),software engineer,25-34,moderate,coding agent,23.0,8.8,11.4,intermediate,21.0,46.47,6.0,high,8.0,high,6.6,low,positive
+173,AIW-0174,2025,germany,technology,enterprise (1000+),software engineer,18-24,very high,coding agent,49.0,23.6,36.1,advanced,18.0,519.66,8.0,low,7.0,high,7.5,high,highly positive
+174,AIW-0175,2026,australia,technology,enterprise (1000+),hr specialist,25-34,very high,multi-agent system,56.0,3.2,1.0,beginner,20.0,281.87,6.0,high,5.0,moderate,13.5,high,neutral
+175,AIW-0176,2025,canada,technology,large (251-1000),sales representative,35-44,moderate,multi-agent system,21.0,8.0,15.7,advanced,34.0,73.05,7.0,moderate,7.0,moderate,8.4,high,positive
+176,AIW-0177,2024,france,consulting & professional services,small (1-50),legal & compliance officer,35-44,moderate,content generation agent,22.0,1.3,-6.6,beginner,10.0,17.59,4.0,very high,3.0,low,8.6,moderate,negative
+177,AIW-0178,2024,netherlands,finance & banking,enterprise (1000+),marketing specialist,35-44,high,content generation agent,77.0,13.6,10.7,expert,57.0,63.37,7.0,high,5.0,high,14.1,low,positive
+178,AIW-0179,2026,canada,retail & e-commerce,large (251-1000),data analyst,25-34,high,multi-agent system,105.0,26.0,42.3,expert,37.0,98.23,10.0,moderate,8.0,excellent,5.5,low,highly positive
+179,AIW-0180,2026,nigeria,technology,large (251-1000),operations manager,35-44,high,multi-agent system,67.0,9.4,23.4,expert,45.0,265.99,6.0,high,7.0,excellent,10.3,moderate,neutral
+180,AIW-0181,2025,mexico,finance & banking,enterprise (1000+),software engineer,35-44,high,coding agent,14.0,10.3,19.7,expert,52.0,104.53,9.0,moderate,5.0,high,5.8,low,highly positive
+181,AIW-0182,2025,pakistan,healthcare,small (1-50),healthcare administrator,45-54,moderate,scheduling & admin agent,40.0,5.4,-5.4,expert,10.0,12.74,6.0,moderate,6.0,high,6.3,high,neutral
+182,AIW-0183,2026,brazil,education,large (251-1000),financial analyst,45-54,moderate,data processing agent,26.0,7.7,29.5,advanced,27.0,99.35,5.0,high,7.0,high,3.0,moderate,positive
+183,AIW-0184,2025,canada,government & public sector,enterprise (1000+),marketing specialist,45-54,no usage,no agent,0.0,0.0,-2.7,beginner,0.0,0.0,6.0,moderate,5.0,low,,moderate,positive
+184,AIW-0185,2025,australia,finance & banking,small (1-50),customer support agent,18-24,high,customer service agent,29.0,4.5,14.6,intermediate,6.0,64.12,7.0,high,4.0,high,11.9,high,neutral
+185,AIW-0186,2025,japan,finance & banking,medium (51-250),customer support agent,25-34,low,customer service agent,6.0,2.1,6.4,intermediate,3.0,16.55,6.0,high,6.0,moderate,16.7,high,neutral
+186,AIW-0187,2026,india,finance & banking,medium (51-250),product manager,35-44,high,content generation agent,59.0,16.0,26.4,advanced,19.0,42.37,7.0,very high,6.0,moderate,9.0,moderate,neutral
+187,AIW-0188,2026,united states,healthcare,medium (51-250),administrative assistant,25-34,moderate,workflow automation agent,19.0,2.9,8.7,intermediate,35.0,18.05,8.0,moderate,5.0,high,16.3,moderate,positive
+188,AIW-0189,2024,united kingdom,education,small (1-50),project manager,35-44,low,content generation agent,,0.7,-3.9,beginner,0.0,14.48,5.0,high,4.0,low,8.7,low,neutral
+189,AIW-0190,2026,pakistan,education,medium (51-250),hr specialist,25-34,moderate,scheduling & admin agent,18.0,2.6,-10.0,intermediate,3.0,43.57,7.0,high,4.0,moderate,11.5,high,positive
+190,AIW-0191,2024,australia,finance & banking,enterprise (1000+),financial analyst,25-34,moderate,data processing agent,12.0,2.6,12.1,intermediate,43.0,62.77,9.0,high,5.0,moderate,5.0,low,positive
+191,AIW-0192,2025,india,manufacturing,small (1-50),customer support agent,45-54,low,customer service agent,6.0,1.4,2.8,intermediate,13.0,22.11,4.0,very high,5.0,moderate,11.2,high,neutral
+192,AIW-0193,2024,india,healthcare,medium (51-250),content writer / editor,25-34,low,content generation agent,6.0,1.9,7.6,beginner,3.0,15.7,6.0,moderate,3.0,low,14.5,high,neutral
+193,AIW-0194,2024,japan,telecommunications,small (1-50),software engineer,45-54,low,coding agent,3.0,0.7,1.7,intermediate,6.0,21.31,7.0,high,4.0,low,6.1,moderate,positive
+194,AIW-0195,2026,united states,technology,medium (51-250),content writer / editor,25-34,very high,multi-agent system,107.0,12.7,13.1,advanced,19.0,156.27,6.0,moderate,7.0,excellent,11.2,moderate,positive
+195,AIW-0196,2026,canada,technology,enterprise (1000+),operations manager,35-44,very high,multi-agent system,74.0,22.7,43.7,advanced,45.0,167.16,8.0,moderate,6.0,high,7.8,low,highly positive
+196,AIW-0197,2026,south africa,telecommunications,medium (51-250),marketing specialist,25-34,high,data processing agent,89.0,15.3,45.1,expert,21.0,128.18,10.0,high,7.0,high,7.7,low,highly positive
+197,AIW-0198,2024,united states,telecommunications,large (251-1000),product manager,25-34,high,content generation agent,34.0,2.5,7.2,intermediate,19.0,76.17,4.0,very high,6.0,moderate,8.5,moderate,neutral
+198,AIW-0199,2026,united states,government & public sector,enterprise (1000+),product manager,25-34,moderate,multi-agent system,28.0,14.1,17.6,expert,63.0,124.46,0.0,moderate,5.0,excellent,7.0,moderate,highly positive
+199,AIW-0200,2026,mexico,telecommunications,enterprise (1000+),software engineer,25-34,high,multi-agent system,65.0,22.4,18.8,expert,18.0,185.99,9.0,moderate,6.0,high,5.5,low,highly positive
+200,AIW-0201,2024,united arab emirates,manufacturing,small (1-50),financial analyst,25-34,moderate,research & analysis agent,6.0,2.4,-0.9,beginner,0.0,24.13,7.0,moderate,3.0,low,14.9,low,neutral
+201,AIW-0202,2026,united states,healthcare,medium (51-250),content writer / editor,25-34,very high,content generation agent,63.0,19.7,25.8,advanced,12.0,96.87,4.0,high,4.0,high,11.7,very high,neutral
+202,AIW-0203,2026,united states,government & public sector,enterprise (1000+),legal & compliance officer,25-34,very high,research & analysis agent,32.0,6.4,9.1,advanced,21.0,109.14,,very high,5.0,high,9.5,very high,negative
+203,AIW-0204,2026,australia,manufacturing,large (251-1000),customer support agent,25-34,moderate,customer service agent,12.0,2.4,3.6,advanced,47.0,30.79,9.0,moderate,6.0,excellent,6.6,low,highly positive
+204,AIW-0205,2026,united states,technology,medium (51-250),software engineer,45-54,very high,multi-agent system,51.0,18.5,30.7,expert,47.0,296.42,9.0,low,6.0,excellent,5.5,high,highly positive
+205,AIW-0206,2026,india,telecommunications,enterprise (1000+),content writer / editor,35-44,moderate,content generation agent,14.0,5.5,19.4,advanced,28.0,44.16,6.0,very high,3.0,moderate,11.6,moderate,neutral
+206,AIW-0207,2026,germany,healthcare,enterprise (1000+),legal & compliance officer,35-44,high,research & analysis agent,22.0,4.4,15.8,expert,113.0,124.11,6.0,high,9.0,excellent,5.0,moderate,positive
+207,AIW-0208,2024,united arab emirates,technology,small (1-50),software engineer,35-44,high,coding agent,22.0,4.3,12.4,intermediate,3.0,58.77,6.0,moderate,4.0,moderate,9.0,moderate,neutral
+208,AIW-0209,2025,japan,consulting & professional services,large (251-1000),operations manager,25-34,high,workflow automation agent,37.0,2.8,-7.6,beginner,0.0,131.43,6.0,very high,6.0,moderate,9.5,moderate,neutral
+209,AIW-0210,2026,germany,energy & utilities,enterprise (1000+),software engineer,25-34,moderate,multi-agent system,28.0,14.7,32.9,expert,32.0,127.91,10.0,low,6.0,moderate,8.1,low,highly positive
+210,AIW-0211,2026,india,manufacturing,small (1-50),administrative assistant,35-44,moderate,scheduling & admin agent,24.0,2.1,15.2,beginner,11.0,28.41,6.0,high,5.0,low,7.8,moderate,positive
+211,AIW-0212,2025,united states,finance & banking,enterprise (1000+),marketing specialist,45-54,high,multi-agent system,76.0,22.3,22.7,beginner,0.0,253.83,5.0,moderate,4.0,low,14.4,moderate,positive
+212,AIW-0213,2026,nigeria,technology,small (1-50),project manager,25-34,very high,scheduling & admin agent,33.0,18.5,7.0,intermediate,4.0,54.61,9.0,low,7.0,high,5.7,moderate,highly positive
+213,AIW-0214,2024,france,consulting & professional services,large (251-1000),sales representative,35-44,moderate,content generation agent,19.0,3.3,1.6,beginner,8.0,21.75,7.0,high,5.0,low,6.1,low,positive
+214,AIW-0215,2024,australia,technology,medium (51-250),legal & compliance officer,25-34,low,workflow automation agent,7.0,1.7,2.7,beginner,7.0,15.31,7.0,high,4.0,low,18.4,low,neutral
+215,AIW-0216,2025,united kingdom,consulting & professional services,medium (51-250),data analyst,25-34,low,data processing agent,7.0,2.7,10.8,intermediate,6.0,30.22,6.0,moderate,5.0,moderate,7.3,low,highly positive
+216,AIW-0217,2024,south africa,government & public sector,medium (51-250),software engineer,45-54,moderate,coding agent,4.0,1.7,-5.5,beginner,6.0,56.09,6.0,moderate,4.0,moderate,7.8,very high,negative
+217,AIW-0218,2026,pakistan,technology,enterprise (1000+),financial analyst,45-54,very high,data processing agent,115.0,26.0,30.2,expert,13.0,130.3,8.0,high,9.0,excellent,,low,highly positive
+218,AIW-0219,2024,singapore,technology,enterprise (1000+),data analyst,35-44,high,coding agent,26.0,5.2,12.6,advanced,27.0,116.24,9.0,high,4.0,low,16.1,low,highly positive
+219,AIW-0220,2025,pakistan,logistics & supply chain,large (251-1000),sales representative,35-44,moderate,multi-agent system,12.0,3.4,-11.0,intermediate,23.0,81.07,7.0,high,5.0,moderate,8.8,moderate,neutral
+220,AIW-0221,2026,united states,healthcare,large (251-1000),hr specialist,35-44,very high,workflow automation agent,92.0,8.8,11.6,intermediate,15.0,126.94,7.0,low,7.0,high,10.8,high,positive
+221,AIW-0222,2025,germany,consulting & professional services,enterprise (1000+),content writer / editor,45-54,moderate,multi-agent system,30.0,6.0,-0.6,intermediate,30.0,111.07,6.0,high,6.0,moderate,8.1,high,negative
+222,AIW-0223,2025,united states,consulting & professional services,medium (51-250),software engineer,25-34,very high,multi-agent system,66.0,11.0,3.9,advanced,55.0,187.4,7.0,low,5.0,moderate,9.4,low,positive
+223,AIW-0224,2026,australia,healthcare,enterprise (1000+),project manager,35-44,moderate,multi-agent system,19.0,4.7,19.9,intermediate,14.0,116.08,8.0,moderate,7.0,high,5.7,moderate,highly positive
+224,AIW-0225,2026,singapore,finance & banking,enterprise (1000+),customer support agent,25-34,high,customer service agent,49.0,2.8,24.7,expert,71.0,197.38,6.0,moderate,6.0,excellent,5.2,moderate,highly positive
+225,AIW-0226,2026,brazil,manufacturing,medium (51-250),financial analyst,45-54,moderate,multi-agent system,33.0,11.3,1.7,beginner,11.0,100.8,8.0,low,4.0,moderate,7.2,very high,neutral
+226,AIW-0227,2026,netherlands,retail & e-commerce,enterprise (1000+),data analyst,35-44,moderate,multi-agent system,37.0,6.2,19.4,advanced,15.0,143.08,5.0,moderate,5.0,moderate,8.6,moderate,highly positive
+227,AIW-0228,2025,united arab emirates,consulting & professional services,small (1-50),data analyst,35-44,moderate,workflow automation agent,15.0,2.4,13.5,intermediate,8.0,72.93,6.0,very high,4.0,moderate,10.9,high,neutral
+228,AIW-0229,2024,india,government & public sector,large (251-1000),financial analyst,25-34,low,research & analysis agent,7.0,2.7,-7.0,intermediate,30.0,22.65,4.0,moderate,5.0,moderate,4.7,low,negative
+229,AIW-0230,2026,australia,government & public sector,large (251-1000),customer support agent,25-34,high,customer service agent,27.0,1.8,11.5,advanced,34.0,38.01,6.0,moderate,6.0,high,5.2,low,highly positive
+230,AIW-0231,2026,united states,education,small (1-50),legal & compliance officer,45-54,high,multi-agent system,40.0,6.0,-3.7,intermediate,23.0,67.11,7.0,high,4.0,moderate,22.8,high,negative
+231,AIW-0232,2026,united arab emirates,telecommunications,large (251-1000),data analyst,25-34,high,research & analysis agent,20.0,2.2,5.9,advanced,50.0,62.65,8.0,very high,5.0,high,7.4,moderate,neutral
+232,AIW-0233,2025,australia,energy & utilities,medium (51-250),software engineer,35-44,high,coding agent,29.0,5.5,-11.0,intermediate,3.0,63.23,5.0,moderate,6.0,moderate,10.0,moderate,neutral
+233,AIW-0234,2026,india,technology,small (1-50),data analyst,45-54,high,coding agent,38.0,7.4,1.2,intermediate,27.0,209.67,7.0,moderate,5.0,moderate,8.3,moderate,neutral
+234,AIW-0235,2026,japan,finance & banking,medium (51-250),administrative assistant,35-44,very high,scheduling & admin agent,89.0,5.2,10.8,intermediate,2.0,60.53,5.0,very high,6.0,high,3.0,very high,neutral
+235,AIW-0236,2025,france,logistics & supply chain,medium (51-250),content writer / editor,25-34,high,content generation agent,28.0,8.9,21.2,advanced,18.0,56.63,5.0,high,11.0,high,8.6,high,positive
+236,AIW-0237,2026,united kingdom,healthcare,large (251-1000),data analyst,45-54,very high,data processing agent,144.0,23.7,26.6,expert,60.0,51.84,8.0,high,8.0,excellent,3.1,low,highly positive
+237,AIW-0238,2024,singapore,technology,enterprise (1000+),financial analyst,35-44,high,data processing agent,16.0,2.8,14.0,intermediate,10.0,83.6,8.0,moderate,5.0,moderate,5.0,low,highly positive
+238,AIW-0239,2026,united kingdom,retail & e-commerce,medium (51-250),content writer / editor,35-44,moderate,content generation agent,14.0,2.6,-1.0,beginner,1.0,27.26,6.0,very high,6.0,moderate,16.5,high,neutral
+239,AIW-0240,2025,canada,technology,small (1-50),software engineer,45-54,low,coding agent,3.0,2.2,-7.3,intermediate,25.0,19.09,4.0,very high,6.0,moderate,9.8,moderate,negative
+240,AIW-0241,2025,pakistan,retail & e-commerce,enterprise (1000+),hr specialist,25-34,moderate,scheduling & admin agent,24.0,12.8,6.1,advanced,23.0,25.04,7.0,low,7.0,high,7.4,moderate,positive
+241,AIW-0242,2024,united arab emirates,energy & utilities,enterprise (1000+),administrative assistant,35-44,low,scheduling & admin agent,17.0,2.6,14.9,intermediate,30.0,17.05,7.0,moderate,5.0,moderate,9.9,low,highly positive
+242,AIW-0243,2026,india,telecommunications,small (1-50),hr specialist,45-54,very high,workflow automation agent,87.0,26.0,37.0,intermediate,5.0,64.25,10.0,low,7.0,excellent,10.2,high,highly positive
+243,AIW-0244,2025,brazil,logistics & supply chain,small (1-50),marketing specialist,55+,moderate,multi-agent system,15.0,1.8,4.7,,0.0,61.55,5.0,moderate,5.0,low,8.3,very high,neutral
+244,AIW-0245,2024,united states,technology,medium (51-250),customer support agent,45-54,moderate,customer service agent,30.0,4.1,5.1,intermediate,25.0,65.35,5.0,moderate,4.0,low,11.9,low,neutral
+245,AIW-0246,2026,singapore,healthcare,medium (51-250),software engineer,35-44,very high,workflow automation agent,67.0,20.2,26.3,expert,30.0,115.47,8.0,low,9.0,excellent,4.2,moderate,highly positive
+246,AIW-0247,2025,japan,retail & e-commerce,small (1-50),hr specialist,35-44,low,content generation agent,3.0,0.2,-15.5,beginner,7.0,11.3,4.0,high,1.0,low,17.1,moderate,negative
+247,AIW-0248,2025,united arab emirates,healthcare,medium (51-250),healthcare administrator,25-34,moderate,scheduling & admin agent,21.0,3.1,1.1,beginner,19.0,15.06,6.0,low,6.0,moderate,9.7,very high,positive
+248,AIW-0249,2024,united arab emirates,finance & banking,enterprise (1000+),data analyst,35-44,moderate,workflow automation agent,31.0,36.5,14.9,advanced,50.0,122.59,7.0,very high,,moderate,12.4,low,neutral
+249,AIW-0250,2026,united states,finance & banking,enterprise (1000+),software engineer,18-24,very high,coding agent,75.0,23.9,37.7,expert,37.0,55.31,10.0,moderate,8.0,excellent,3.4,moderate,highly positive
+250,AIW-0251,2025,india,manufacturing,small (1-50),sales representative,35-44,high,customer service agent,19.0,1.2,-2.3,intermediate,0.0,43.1,8.0,moderate,5.0,moderate,17.0,moderate,positive
+251,AIW-0252,2025,pakistan,healthcare,medium (51-250),software engineer,25-34,no usage,no agent,0.0,0.0,1.3,beginner,11.0,0.0,5.0,high,1.0,low,,low,neutral
+252,AIW-0253,2025,netherlands,government & public sector,large (251-1000),content writer / editor,25-34,high,content generation agent,40.0,4.3,11.9,advanced,0.0,25.22,6.0,high,5.0,high,5.9,high,neutral
+253,AIW-0254,2026,united kingdom,consulting & professional services,medium (51-250),software engineer,25-34,moderate,multi-agent system,31.0,6.8,5.9,intermediate,2.0,126.42,6.0,moderate,5.0,moderate,10.3,high,neutral
+254,AIW-0255,2025,nigeria,consulting & professional services,large (251-1000),financial analyst,35-44,moderate,data processing agent,26.0,5.6,30.8,intermediate,6.0,113.35,7.0,moderate,5.0,moderate,6.2,low,positive
+255,AIW-0256,2024,united kingdom,technology,medium (51-250),sales representative,25-34,moderate,research & analysis agent,6.0,1.0,-9.8,beginner,3.0,16.28,3.0,very high,5.0,low,16.1,moderate,negative
+256,AIW-0257,2026,nigeria,finance & banking,large (251-1000),legal & compliance officer,18-24,moderate,multi-agent system,18.0,4.7,6.2,intermediate,11.0,98.93,4.0,high,6.0,high,8.0,moderate,neutral
+257,AIW-0258,2026,germany,manufacturing,enterprise (1000+),customer support agent,45-54,moderate,customer service agent,52.0,6.5,35.5,advanced,11.0,64.34,9.0,high,6.0,high,4.4,very high,positive
+258,AIW-0259,2025,united states,manufacturing,medium (51-250),hr specialist,55+,moderate,scheduling & admin agent,10.0,1.1,-0.7,beginner,19.0,20.35,4.0,moderate,4.0,moderate,10.8,very high,negative
+259,AIW-0260,2024,brazil,consulting & professional services,large (251-1000),operations manager,25-34,moderate,workflow automation agent,17.0,5.2,1.1,intermediate,11.0,71.41,4.0,high,6.0,low,4.6,moderate,positive
+260,AIW-0261,2026,pakistan,healthcare,medium (51-250),hr specialist,45-54,high,content generation agent,61.0,16.0,12.7,intermediate,22.0,42.81,8.0,low,9.0,high,6.6,high,highly positive
+261,AIW-0262,2025,united states,retail & e-commerce,medium (51-250),legal & compliance officer,55+,low,data processing agent,6.0,0.6,6.9,beginner,0.0,20.66,5.0,very high,4.0,low,8.8,moderate,positive
+262,AIW-0263,2025,pakistan,finance & banking,medium (51-250),project manager,25-34,moderate,scheduling & admin agent,19.0,4.6,-4.9,intermediate,27.0,25.98,6.0,high,5.0,moderate,13.9,moderate,neutral
+263,AIW-0264,2026,india,retail & e-commerce,enterprise (1000+),marketing specialist,45-54,high,content generation agent,24.0,3.1,-4.8,intermediate,3.0,77.05,8.0,moderate,6.0,moderate,5.8,moderate,positive
+264,AIW-0265,2024,united kingdom,retail & e-commerce,small (1-50),marketing specialist,25-34,low,content generation agent,6.0,0.5,1.1,beginner,0.0,17.82,5.0,low,4.0,moderate,9.6,high,negative
+265,AIW-0266,2024,germany,finance & banking,small (1-50),legal & compliance officer,35-44,no usage,no agent,0.0,0.0,2.2,beginner,5.0,0.0,5.0,high,3.0,low,,very high,neutral
+266,AIW-0267,2026,united arab emirates,technology,large (251-1000),financial analyst,25-34,very high,research & analysis agent,44.0,10.4,23.7,expert,44.0,215.02,7.0,high,7.0,high,7.0,low,positive
+267,AIW-0268,2026,united kingdom,finance & banking,large (251-1000),software engineer,18-24,low,multi-agent system,17.0,4.9,17.5,advanced,14.0,67.95,7.0,very high,5.0,moderate,6.5,low,neutral
+268,AIW-0269,2026,india,technology,medium (51-250),customer support agent,35-44,high,customer service agent,53.0,3.7,4.5,expert,35.0,63.44,9.0,moderate,6.0,high,10.7,moderate,highly positive
+269,AIW-0270,2025,united states,finance & banking,enterprise (1000+),administrative assistant,25-34,moderate,scheduling & admin agent,13.0,2.8,11.4,advanced,18.0,37.16,8.0,moderate,5.0,moderate,6.0,low,highly positive
+270,AIW-0271,2025,united kingdom,healthcare,medium (51-250),financial analyst,35-44,low,multi-agent system,12.0,4.1,1.4,intermediate,22.0,33.57,6.0,moderate,4.0,moderate,8.9,moderate,positive
+271,AIW-0272,2026,brazil,technology,enterprise (1000+),data analyst,35-44,high,research & analysis agent,26.0,4.1,-9.9,beginner,7.0,56.85,6.0,moderate,4.0,moderate,13.7,high,neutral
+272,AIW-0273,2025,nigeria,healthcare,small (1-50),product manager,18-24,low,research & analysis agent,4.0,0.7,15.7,intermediate,23.0,22.78,5.0,very high,5.0,moderate,5.9,low,positive
+273,AIW-0274,2025,india,technology,medium (51-250),software engineer,25-34,moderate,coding agent,15.0,3.1,18.6,intermediate,20.0,186.81,7.0,moderate,4.0,moderate,7.5,moderate,positive
+274,AIW-0275,2026,united arab emirates,government & public sector,small (1-50),legal & compliance officer,25-34,low,research & analysis agent,5.0,2.4,-4.3,intermediate,0.0,22.55,5.0,moderate,5.0,moderate,15.1,moderate,negative
+275,AIW-0276,2026,india,finance & banking,small (1-50),customer support agent,55+,moderate,customer service agent,34.0,5.9,-13.2,intermediate,3.0,31.25,6.0,very high,6.0,moderate,10.4,high,negative
+276,AIW-0277,2026,united kingdom,consulting & professional services,medium (51-250),marketing specialist,35-44,high,multi-agent system,74.0,18.0,20.8,advanced,33.0,189.97,6.0,low,5.0,moderate,17.6,high,positive
+277,AIW-0278,2026,singapore,healthcare,medium (51-250),healthcare administrator,18-24,high,multi-agent system,16.0,6.0,14.2,intermediate,12.0,105.1,7.0,moderate,6.0,high,11.0,high,positive
+278,AIW-0279,2025,australia,manufacturing,small (1-50),financial analyst,45-54,moderate,data processing agent,10.0,0.8,-19.3,intermediate,0.0,42.57,5.0,moderate,3.0,moderate,11.8,moderate,neutral
+279,AIW-0280,2025,canada,energy & utilities,medium (51-250),product manager,25-34,low,multi-agent system,7.0,1.4,-1.9,beginner,8.0,81.75,9.0,moderate,3.0,low,8.2,low,positive
+280,AIW-0281,2026,united states,technology,large (251-1000),operations manager,35-44,very high,multi-agent system,50.0,,7.1,advanced,32.0,229.27,7.0,moderate,7.0,high,11.3,very high,neutral
+281,AIW-0282,2024,canada,technology,enterprise (1000+),software engineer,45-54,high,coding agent,13.0,,15.5,advanced,22.0,351.57,6.0,moderate,7.0,high,6.8,moderate,positive
+282,AIW-0283,2025,netherlands,consulting & professional services,medium (51-250),operations manager,35-44,moderate,workflow automation agent,19.0,2.4,9.4,intermediate,34.0,31.99,6.0,moderate,7.0,moderate,11.4,high,positive
+283,AIW-0284,2026,singapore,manufacturing,large (251-1000),data analyst,45-54,very high,research & analysis agent,80.0,26.0,29.0,expert,111.0,47.57,9.0,low,6.0,excellent,5.6,very high,highly positive
+284,AIW-0285,2025,france,logistics & supply chain,enterprise (1000+),software engineer,35-44,very high,data processing agent,109.0,14.7,,advanced,11.0,159.75,8.0,moderate,8.0,excellent,6.4,moderate,highly positive
+285,AIW-0286,2026,south africa,retail & e-commerce,large (251-1000),project manager,35-44,high,multi-agent system,18.0,10.3,,beginner,0.0,108.57,8.0,low,2.0,moderate,9.5,high,positive
+286,AIW-0287,2026,canada,education,large (251-1000),product manager,35-44,high,content generation agent,40.0,6.2,28.8,advanced,53.0,67.99,7.0,high,5.0,high,7.6,low,positive
+287,AIW-0288,2025,united states,manufacturing,large (251-1000),hr specialist,55+,moderate,workflow automation agent,24.0,4.1,12.0,beginner,10.0,71.62,5.0,high,4.0,low,16.4,very high,neutral
+288,AIW-0289,2026,france,government & public sector,large (251-1000),legal & compliance officer,45-54,low,multi-agent system,6.0,1.7,7.5,beginner,6.0,18.91,5.0,low,4.0,moderate,9.1,moderate,neutral
+289,AIW-0290,2024,mexico,healthcare,medium (51-250),sales representative,25-34,low,research & analysis agent,6.0,1.9,-15.2,beginner,13.0,14.15,5.0,high,4.0,low,10.5,moderate,negative
+290,AIW-0291,2024,germany,retail & e-commerce,enterprise (1000+),product manager,25-34,moderate,data processing agent,31.0,2.5,-8.7,beginner,4.0,25.85,,moderate,3.0,low,9.6,low,neutral
+291,AIW-0292,2026,india,logistics & supply chain,small (1-50),operations manager,25-34,high,data processing agent,28.0,6.7,17.2,expert,51.0,,8.0,high,7.0,high,3.4,low,highly positive
+292,AIW-0293,2026,france,logistics & supply chain,large (251-1000),financial analyst,45-54,very high,multi-agent system,89.0,20.7,36.7,expert,,139.78,6.0,low,5.0,high,5.8,very high,highly positive
+293,AIW-0294,2024,france,consulting & professional services,medium (51-250),software engineer,35-44,low,coding agent,3.0,0.6,15.6,intermediate,11.0,24.25,3.0,very high,4.0,low,9.9,moderate,negative
+294,AIW-0295,2024,south africa,telecommunications,small (1-50),administrative assistant,18-24,low,workflow automation agent,6.0,0.5,13.3,beginner,3.0,28.25,3.0,high,4.0,low,7.2,moderate,negative
+295,AIW-0296,2025,united kingdom,consulting & professional services,large (251-1000),financial analyst,25-34,moderate,research & analysis agent,14.0,,29.1,advanced,11.0,32.59,9.0,high,8.0,high,11.6,moderate,positive
+296,AIW-0297,2026,canada,logistics & supply chain,medium (51-250),financial analyst,18-24,moderate,research & analysis agent,25.0,5.2,4.2,advanced,12.0,37.99,7.0,high,7.0,high,,moderate,positive
+297,AIW-0298,2025,united states,technology,large (251-1000),content writer / editor,35-44,high,content generation agent,42.0,9.8,1.8,advanced,9.0,57.83,4.0,very high,6.0,high,14.7,moderate,positive
+298,AIW-0299,2026,brazil,consulting & professional services,medium (51-250),content writer / editor,35-44,very high,content generation agent,65.0,14.1,19.8,intermediate,18.0,43.38,7.0,moderate,5.0,moderate,12.2,very high,positive
+299,AIW-0300,2026,india,retail & e-commerce,enterprise (1000+),product manager,45-54,high,multi-agent system,76.0,26.0,32.3,expert,96.0,216.79,9.0,moderate,8.0,excellent,7.7,moderate,highly positive
+300,AIW-0301,2025,australia,technology,small (1-50),data analyst,25-34,moderate,coding agent,14.0,2.2,7.1,beginner,2.0,104.29,5.0,moderate,5.0,moderate,6.2,low,positive
+301,AIW-0302,2026,japan,finance & banking,small (1-50),data analyst,35-44,very high,research & analysis agent,22.0,4.4,9.8,intermediate,0.0,43.9,8.0,very high,6.0,excellent,7.6,high,neutral
+302,AIW-0303,2026,canada,manufacturing,small (1-50),financial analyst,35-44,very high,multi-agent system,64.0,,30.4,intermediate,0.0,157.33,7.0,low,6.0,moderate,7.4,high,positive
+303,AIW-0304,2025,netherlands,consulting & professional services,enterprise (1000+),sales representative,45-54,moderate,customer service agent,30.0,3.4,,intermediate,14.0,34.65,8.0,high,4.0,low,7.2,moderate,neutral
+304,AIW-0305,2025,united states,education,enterprise (1000+),hr specialist,25-34,high,scheduling & admin agent,18.0,4.8,3.7,intermediate,13.0,109.31,8.0,moderate,6.0,high,,moderate,positive
+305,AIW-0306,2025,germany,technology,enterprise (1000+),financial analyst,45-54,very high,data processing agent,55.0,7.3,15.9,intermediate,0.0,126.92,9.0,moderate,7.0,moderate,6.0,moderate,positive
+306,AIW-0307,2024,mexico,retail & e-commerce,large (251-1000),customer support agent,45-54,moderate,workflow automation agent,16.0,1.1,-13.5,intermediate,19.0,47.18,6.0,moderate,3.0,low,10.4,low,neutral
+307,AIW-0308,2025,japan,government & public sector,medium (51-250),customer support agent,45-54,no usage,no agent,0.0,0.0,-3.8,intermediate,5.0,0.0,7.0,high,4.0,low,,moderate,neutral
+308,AIW-0309,2024,australia,logistics & supply chain,medium (51-250),financial analyst,55+,moderate,research & analysis agent,19.0,7.1,0.1,beginner,0.0,38.47,5.0,very high,4.0,low,16.3,very high,negative
+309,AIW-0310,2024,united states,logistics & supply chain,small (1-50),marketing specialist,45-54,low,content generation agent,6.0,1.6,3.9,beginner,1.0,15.56,7.0,high,5.0,moderate,5.3,moderate,positive
+310,AIW-0311,2025,netherlands,technology,enterprise (1000+),software engineer,25-34,high,data processing agent,68.0,8.0,19.0,expert,29.0,100.0,10.0,very high,7.0,excellent,5.6,low,highly positive
+311,AIW-0312,2026,united states,telecommunications,small (1-50),product manager,45-54,high,multi-agent system,26.0,6.8,0.8,beginner,,,4.0,high,5.0,low,15.3,high,neutral
+312,AIW-0313,2024,australia,healthcare,medium (51-250),marketing specialist,25-34,low,content generation agent,3.0,1.8,6.1,beginner,6.0,11.53,5.0,high,4.0,low,10.7,moderate,neutral
+313,AIW-0314,2026,singapore,healthcare,small (1-50),content writer / editor,35-44,very high,content generation agent,26.0,4.9,9.3,expert,55.0,28.06,6.0,moderate,7.0,excellent,5.3,high,highly positive
+314,AIW-0315,2025,south africa,healthcare,medium (51-250),product manager,45-54,low,data processing agent,14.0,2.5,7.1,beginner,10.0,13.52,5.0,very high,4.0,low,7.6,low,positive
+315,AIW-0316,2024,germany,logistics & supply chain,large (251-1000),administrative assistant,35-44,moderate,scheduling & admin agent,13.0,1.2,1.1,intermediate,32.0,19.52,6.0,moderate,6.0,low,4.9,moderate,positive
+316,AIW-0317,2024,canada,retail & e-commerce,enterprise (1000+),marketing specialist,45-54,low,content generation agent,14.0,2.7,-2.7,beginner,,38.07,6.0,low,2.0,low,11.8,moderate,neutral
+317,AIW-0318,2024,japan,retail & e-commerce,medium (51-250),project manager,25-34,low,workflow automation agent,4.0,0.9,-10.4,beginner,9.0,26.97,4.0,very high,3.0,moderate,9.1,moderate,negative
+318,AIW-0319,2025,japan,consulting & professional services,medium (51-250),customer support agent,18-24,low,customer service agent,5.0,1.1,-5.6,beginner,9.0,26.26,4.0,high,4.0,moderate,11.2,high,neutral
+319,AIW-0320,2025,united states,retail & e-commerce,large (251-1000),project manager,,moderate,scheduling & admin agent,31.0,2.7,-5.6,beginner,17.0,,7.0,high,5.0,low,63.2,low,neutral
+320,AIW-0321,2026,united kingdom,telecommunications,small (1-50),marketing specialist,45-54,high,research & analysis agent,17.0,7.8,20.8,intermediate,243.0,,7.0,low,7.0,moderate,7.4,moderate,highly positive
+321,AIW-0322,2024,brazil,logistics & supply chain,large (251-1000),software engineer,25-34,high,coding agent,20.0,2.5,-4.9,intermediate,24.0,101.6,5.0,moderate,6.0,moderate,7.4,low,positive
+322,AIW-0323,2026,japan,finance & banking,medium (51-250),sales representative,35-44,high,workflow automation agent,51.0,18.9,31.8,advanced,27.0,70.25,8.0,low,3.0,high,6.9,moderate,highly positive
+323,AIW-0324,2024,france,consulting & professional services,enterprise (1000+),project manager,25-34,moderate,workflow automation agent,16.0,0.9,0.3,intermediate,2.0,28.09,6.0,high,5.0,moderate,9.8,low,neutral
+324,AIW-0325,2024,mexico,technology,small (1-50),administrative assistant,35-44,moderate,scheduling & admin agent,10.0,0.8,-8.8,beginner,3.0,19.02,4.0,moderate,4.0,moderate,6.5,high,neutral
+325,AIW-0326,2024,germany,logistics & supply chain,small (1-50),marketing specialist,18-24,high,workflow automation agent,48.0,3.7,-1.3,advanced,1.0,145.55,8.0,moderate,7.0,moderate,8.4,low,positive
+326,AIW-0327,2026,united kingdom,retail & e-commerce,enterprise (1000+),administrative assistant,35-44,very high,scheduling & admin agent,51.0,10.1,13.5,advanced,11.0,61.75,10.0,low,9.0,excellent,5.2,high,highly positive
+327,AIW-0328,2024,united states,healthcare,large (251-1000),project manager,18-24,no usage,no agent,0.0,0.0,1.4,beginner,14.0,0.0,7.0,high,2.0,low,,low,neutral
+328,AIW-0329,2026,japan,manufacturing,small (1-50),data analyst,55+,low,data processing agent,15.0,5.4,17.3,beginner,0.0,21.87,5.0,high,3.0,moderate,9.0,high,neutral
+329,AIW-0330,2025,mexico,healthcare,small (1-50),financial analyst,45-54,low,workflow automation agent,11.0,0.7,-0.4,intermediate,23.0,17.41,5.0,very high,6.0,high,10.7,moderate,neutral
+330,AIW-0331,2026,united kingdom,technology,enterprise (1000+),hr specialist,35-44,high,multi-agent system,27.0,3.8,14.2,advanced,10.0,276.6,6.0,moderate,7.0,high,8.7,very high,positive
+331,AIW-0332,2024,canada,retail & e-commerce,large (251-1000),product manager,,no usage,no agent,0.0,0.0,5.4,beginner,7.0,0.0,4.0,moderate,3.0,low,,low,positive
+332,AIW-0333,2026,united arab emirates,technology,medium (51-250),financial analyst,35-44,very high,multi-agent system,122.0,26.0,37.2,advanced,254.0,184.26,8.0,moderate,7.0,high,6.6,high,highly positive
+333,AIW-0334,2026,australia,technology,large (251-1000),software engineer,45-54,high,data processing agent,28.0,4.7,25.8,intermediate,12.0,109.53,7.0,moderate,5.0,high,7.3,high,positive
+334,AIW-0335,2026,australia,consulting & professional services,large (251-1000),operations manager,55+,high,multi-agent system,50.0,5.9,,advanced,42.0,55.93,5.0,very high,7.0,moderate,11.7,low,positive
+335,AIW-0336,2025,united states,healthcare,small (1-50),customer support agent,45-54,low,customer service agent,12.0,1.8,6.3,beginner,7.0,13.64,3.0,high,5.0,low,7.2,high,negative
+336,AIW-0337,2025,united states,manufacturing,medium (51-250),customer support agent,35-44,high,customer service agent,12.0,1.4,-13.3,intermediate,7.0,83.09,5.0,low,6.0,moderate,9.2,very high,neutral
+337,AIW-0338,2026,united arab emirates,technology,enterprise (1000+),marketing specialist,55+,high,multi-agent system,50.0,19.3,24.7,advanced,12.0,319.81,5.0,moderate,7.0,high,10.7,very high,positive
+338,AIW-0339,2026,india,healthcare,medium (51-250),marketing specialist,25-34,very high,content generation agent,67.0,22.6,44.6,advanced,34.0,157.85,8.0,moderate,6.0,moderate,6.6,high,highly positive
+339,AIW-0340,2025,netherlands,consulting & professional services,large (251-1000),legal & compliance officer,35-44,moderate,research & analysis agent,19.0,11.8,23.8,intermediate,0.0,25.15,8.0,moderate,7.0,high,7.4,high,highly positive
+340,AIW-0341,2024,india,finance & banking,enterprise (1000+),financial analyst,35-44,moderate,research & analysis agent,8.0,1.0,-0.4,intermediate,39.0,88.43,4.0,high,4.0,low,16.3,moderate,negative
+341,AIW-0342,2026,japan,consulting & professional services,medium (51-250),financial analyst,45-54,very high,multi-agent system,71.0,14.4,26.5,advanced,9.0,186.69,8.0,moderate,4.0,moderate,7.1,high,highly positive
+342,AIW-0343,2025,germany,education,enterprise (1000+),sales representative,45-54,moderate,research & analysis agent,11.0,1.9,3.5,intermediate,40.0,32.28,5.0,very high,5.0,moderate,6.8,moderate,neutral
+343,AIW-0344,2024,singapore,technology,small (1-50),data analyst,35-44,low,data processing agent,3.0,1.1,6.8,intermediate,13.0,21.54,4.0,very high,5.0,low,12.1,moderate,neutral
+344,AIW-0345,2026,mexico,finance & banking,enterprise (1000+),software engineer,25-34,high,multi-agent system,54.0,14.0,42.4,intermediate,0.0,185.22,7.0,high,7.0,moderate,6.5,very high,positive
+345,AIW-0346,2024,united states,retail & e-commerce,medium (51-250),software engineer,18-24,moderate,coding agent,5.0,3.3,7.0,intermediate,17.0,63.59,5.0,moderate,5.0,high,5.6,low,positive
+346,AIW-0347,2025,mexico,technology,medium (51-250),software engineer,25-34,very high,coding agent,48.0,20.4,19.0,intermediate,24.0,160.65,8.0,low,6.0,moderate,8.2,moderate,highly positive
+347,AIW-0348,2025,united states,technology,large (251-1000),financial analyst,25-34,high,multi-agent system,53.0,26.0,-41.5,advanced,56.0,141.11,7.0,low,6.0,high,6.7,moderate,highly positive
+348,AIW-0349,2026,nigeria,government & public sector,enterprise (1000+),customer support agent,25-34,high,customer service agent,81.0,2.2,9.9,advanced,0.0,53.54,8.0,high,7.0,moderate,7.6,moderate,positive
+349,AIW-0350,2025,india,education,small (1-50),marketing specialist,45-54,high,research & analysis agent,47.0,11.8,0.9,intermediate,12.0,56.78,6.0,very high,9.0,high,8.7,high,positive
+350,AIW-0351,2026,singapore,technology,small (1-50),customer support agent,25-34,high,workflow automation agent,56.0,5.8,26.4,expert,40.0,54.09,8.0,high,10.0,excellent,6.8,moderate,highly positive
+351,AIW-0352,2024,australia,retail & e-commerce,small (1-50),marketing specialist,35-44,moderate,content generation agent,26.0,4.2,-2.3,,2.0,26.33,6.0,high,4.0,low,8.9,low,neutral
+352,AIW-0353,2025,japan,consulting & professional services,small (1-50),hr specialist,55+,low,workflow automation agent,6.0,0.3,-0.4,beginner,0.0,13.82,6.0,moderate,4.0,moderate,5.2,high,negative
+353,AIW-0354,2026,canada,finance & banking,large (251-1000),software engineer,18-24,very high,coding agent,63.0,17.2,22.5,expert,48.0,289.24,7.0,moderate,8.0,excellent,3.9,moderate,highly positive
+354,AIW-0355,2024,brazil,technology,large (251-1000),marketing specialist,,moderate,research & analysis agent,4.0,1.1,-5.7,beginner,6.0,71.49,7.0,moderate,4.0,low,9.6,high,neutral
+355,AIW-0356,2026,united kingdom,technology,enterprise (1000+),software engineer,55+,very high,multi-agent system,106.0,26.0,28.6,advanced,22.0,269.54,9.0,low,4.0,high,4.9,very high,highly positive
+356,AIW-0357,2024,united states,telecommunications,medium (51-250),software engineer,35-44,high,coding agent,9.0,6.5,10.4,intermediate,29.0,160.73,7.0,high,5.0,moderate,5.9,moderate,positive
+357,AIW-0358,2024,united states,retail & e-commerce,small (1-50),project manager,35-44,low,multi-agent system,7.0,0.6,-9.5,beginner,6.0,32.7,4.0,moderate,3.0,low,12.2,low,negative
+358,AIW-0359,2026,united states,energy & utilities,enterprise (1000+),financial analyst,25-34,high,research & analysis agent,23.0,4.5,21.7,advanced,12.0,110.09,9.0,moderate,7.0,high,5.1,low,highly positive
+359,AIW-0360,2026,canada,technology,small (1-50),administrative assistant,35-44,high,workflow automation agent,27.0,3.4,21.2,advanced,30.0,48.69,7.0,high,9.0,excellent,2.5,moderate,highly positive
+360,AIW-0361,2025,singapore,finance & banking,medium (51-250),marketing specialist,45-54,moderate,multi-agent system,21.0,4.8,-4.7,intermediate,12.0,88.21,5.0,very high,2.0,low,17.2,moderate,negative
+361,AIW-0362,2025,united states,healthcare,enterprise (1000+),operations manager,25-34,high,data processing agent,47.0,4.3,-8.7,advanced,41.0,155.01,10.0,very high,4.0,moderate,17.3,low,negative
+362,AIW-0363,2026,united states,finance & banking,enterprise (1000+),data analyst,18-24,very high,data processing agent,55.0,4.8,23.2,advanced,19.0,104.42,8.0,moderate,9.0,excellent,6.7,moderate,positive
+363,AIW-0364,2025,united states,consulting & professional services,large (251-1000),project manager,18-24,moderate,multi-agent system,29.0,17.6,20.6,advanced,24.0,84.02,6.0,moderate,4.0,high,5.9,low,positive
+364,AIW-0365,2025,canada,consulting & professional services,small (1-50),data analyst,18-24,high,research & analysis agent,34.0,7.8,6.6,intermediate,0.0,57.89,7.0,moderate,5.0,moderate,8.4,high,positive
+365,AIW-0366,2025,germany,manufacturing,small (1-50),sales representative,,moderate,content generation agent,23.0,3.8,8.5,intermediate,4.0,28.85,7.0,moderate,4.0,moderate,5.6,high,neutral
+366,AIW-0367,2026,united states,energy & utilities,medium (51-250),operations manager,35-44,low,research & analysis agent,6.0,1.9,-0.1,intermediate,42.0,25.32,6.0,low,7.0,moderate,5.9,low,positive
+367,AIW-0368,2024,united states,government & public sector,enterprise (1000+),data analyst,35-44,high,research & analysis agent,13.0,2.0,-4.5,intermediate,18.0,112.25,4.0,very high,5.0,moderate,14.9,very high,negative
+368,AIW-0369,2025,canada,healthcare,small (1-50),sales representative,55+,moderate,content generation agent,16.0,2.2,0.9,beginner,5.0,25.42,5.0,high,7.0,low,12.4,moderate,positive
+369,AIW-0370,2024,india,healthcare,medium (51-250),customer support agent,25-34,low,customer service agent,5.0,0.5,4.0,beginner,0.0,9.3,2.0,high,4.0,moderate,8.2,moderate,neutral
+370,AIW-0371,2026,united states,retail & e-commerce,large (251-1000),data analyst,55+,very high,multi-agent system,38.0,5.0,35.1,expert,58.0,164.75,10.0,high,8.0,excellent,5.5,low,highly positive
+371,AIW-0372,2024,united states,technology,large (251-1000),customer support agent,18-24,moderate,customer service agent,15.0,2.9,5.8,intermediate,20.0,32.5,6.0,moderate,5.0,low,11.5,moderate,neutral
+372,AIW-0373,2025,india,retail & e-commerce,large (251-1000),customer support agent,18-24,moderate,customer service agent,21.0,2.7,3.5,beginner,7.0,31.05,6.0,high,6.0,moderate,7.1,moderate,positive
+373,AIW-0374,2024,canada,telecommunications,enterprise (1000+),customer support agent,35-44,high,workflow automation agent,45.0,8.8,-16.2,beginner,11.0,86.69,5.0,high,2.0,low,12.3,low,negative
+374,AIW-0375,2025,pakistan,retail & e-commerce,large (251-1000),content writer / editor,25-34,moderate,content generation agent,13.0,4.7,18.9,expert,32.0,30.15,10.0,high,6.0,high,8.9,low,highly positive
+375,AIW-0376,2026,australia,consulting & professional services,medium (51-250),legal & compliance officer,25-34,very high,content generation agent,53.0,23.2,35.6,advanced,31.0,31.42,10.0,moderate,8.0,excellent,11.3,high,highly positive
+376,AIW-0377,2026,united kingdom,telecommunications,enterprise (1000+),marketing specialist,25-34,high,multi-agent system,95.0,23.0,36.5,advanced,10.0,480.93,10.0,low,6.0,high,15.1,very high,highly positive
+377,AIW-0378,2025,brazil,technology,medium (51-250),customer support agent,35-44,moderate,customer service agent,13.0,1.7,11.1,beginner,5.0,46.54,,high,5.0,moderate,6.1,very high,negative
+378,AIW-0379,2024,united kingdom,technology,small (1-50),customer support agent,35-44,high,customer service agent,37.0,5.5,13.0,intermediate,3.0,147.12,3.0,high,4.0,moderate,14.6,very high,neutral
+379,AIW-0380,2026,india,technology,large (251-1000),operations manager,25-34,very high,multi-agent system,75.0,12.9,7.2,intermediate,17.0,199.73,7.0,high,8.0,excellent,9.9,moderate,positive
+380,AIW-0381,2026,nigeria,logistics & supply chain,medium (51-250),data analyst,25-34,high,data processing agent,38.0,6.8,128.3,advanced,38.0,66.43,9.0,very high,5.0,high,8.8,moderate,positive
+381,AIW-0382,2025,united states,finance & banking,medium (51-250),sales representative,35-44,moderate,research & analysis agent,27.0,2.9,3.7,advanced,20.0,46.22,8.0,moderate,5.0,moderate,7.0,low,positive
+382,AIW-0383,2025,japan,technology,enterprise (1000+),data analyst,35-44,moderate,data processing agent,35.0,7.0,12.3,beginner,11.0,25.66,3.0,moderate,4.0,low,14.9,high,positive
+383,AIW-0384,2026,germany,government & public sector,large (251-1000),software engineer,18-24,low,coding agent,7.0,2.1,-3.2,intermediate,20.0,32.47,5.0,moderate,,moderate,5.4,very high,neutral
+384,AIW-0385,2025,united states,finance & banking,medium (51-250),healthcare administrator,25-34,low,data processing agent,8.0,0.8,-3.9,beginner,9.0,22.74,4.0,very high,4.0,low,10.9,low,neutral
+385,AIW-0386,2024,united states,finance & banking,large (251-1000),data analyst,35-44,moderate,coding agent,23.0,5.2,5.0,intermediate,7.0,78.31,5.0,high,6.0,moderate,4.0,low,positive
+386,AIW-0387,2024,japan,finance & banking,medium (51-250),operations manager,35-44,low,data processing agent,22.0,2.6,9.9,intermediate,6.0,23.64,4.0,high,4.0,moderate,6.2,low,neutral
+387,AIW-0388,2025,united kingdom,technology,small (1-50),data analyst,45-54,high,multi-agent system,57.0,3.6,3.5,intermediate,16.0,57.4,5.0,high,5.0,moderate,9.0,moderate,neutral
+388,AIW-0389,2024,united states,education,medium (51-250),administrative assistant,35-44,low,scheduling & admin agent,7.0,1.2,-6.9,beginner,26.0,10.61,6.0,high,5.0,low,6.2,moderate,positive
+389,AIW-0390,2026,australia,healthcare,enterprise (1000+),customer support agent,35-44,high,customer service agent,51.0,3.2,-5.1,intermediate,0.0,65.02,4.0,very high,5.0,moderate,10.4,moderate,neutral
+390,AIW-0391,2026,germany,technology,enterprise (1000+),software engineer,25-34,very high,coding agent,51.0,6.5,12.9,advanced,8.0,74.5,9.0,moderate,9.0,excellent,5.9,high,positive
+391,AIW-0392,2026,australia,technology,enterprise (1000+),administrative assistant,45-54,very high,scheduling & admin agent,125.0,12.4,21.1,advanced,,123.41,6.0,very high,7.0,high,9.7,very high,positive
+392,AIW-0393,2026,japan,telecommunications,large (251-1000),operations manager,25-34,high,data processing agent,32.0,5.7,9.8,beginner,3.0,32.7,,high,6.0,moderate,8.4,high,neutral
+393,AIW-0394,2026,france,telecommunications,medium (51-250),financial analyst,25-34,very high,data processing agent,71.0,26.0,25.9,expert,14.0,126.23,10.0,low,6.0,excellent,6.2,moderate,highly positive
+394,AIW-0395,2026,brazil,consulting & professional services,medium (51-250),project manager,55+,high,workflow automation agent,92.0,5.9,,intermediate,8.0,67.13,7.0,high,5.0,high,6.7,high,neutral
+395,AIW-0396,2024,canada,technology,medium (51-250),sales representative,25-34,moderate,multi-agent system,18.0,3.9,-7.8,beginner,17.0,115.72,3.0,high,3.0,low,11.8,very high,negative
+396,AIW-0397,2025,united states,energy & utilities,medium (51-250),financial analyst,25-34,moderate,research & analysis agent,12.0,1.5,18.3,beginner,4.0,15.25,9.0,moderate,6.0,moderate,9.3,very high,highly positive
+397,AIW-0398,2026,germany,technology,small (1-50),sales representative,45-54,moderate,content generation agent,,3.5,7.7,intermediate,18.0,13.97,7.0,moderate,6.0,moderate,12.6,high,neutral
+398,AIW-0399,2026,india,telecommunications,medium (51-250),operations manager,25-34,very high,workflow automation agent,73.0,11.2,20.6,expert,35.0,122.94,8.0,moderate,8.0,moderate,7.0,low,highly positive
+399,AIW-0400,2025,singapore,logistics & supply chain,medium (51-250),product manager,35-44,moderate,research & analysis agent,10.0,2.4,0.5,beginner,5.0,60.19,4.0,high,3.0,low,16.3,moderate,neutral
+400,AIW-0401,2025,united arab emirates,government & public sector,medium (51-250),operations manager,35-44,low,research & analysis agent,3.0,0.9,6.4,beginner,17.0,25.45,6.0,moderate,5.0,moderate,16.2,high,neutral
+401,AIW-0402,2025,united arab emirates,retail & e-commerce,medium (51-250),operations manager,35-44,moderate,scheduling & admin agent,16.0,4.6,14.5,beginner,3.0,30.08,8.0,moderate,4.0,moderate,7.8,moderate,highly positive
+402,AIW-0403,2025,singapore,government & public sector,medium (51-250),project manager,18-24,moderate,workflow automation agent,15.0,7.2,19.4,intermediate,18.0,58.2,7.0,moderate,7.0,high,7.6,low,positive
+403,AIW-0404,2024,united arab emirates,technology,large (251-1000),project manager,25-34,moderate,scheduling & admin agent,6.0,0.7,-17.9,beginner,9.0,35.04,6.0,moderate,6.0,moderate,7.7,high,neutral
+404,AIW-0405,2024,canada,retail & e-commerce,small (1-50),administrative assistant,45-54,no usage,no agent,0.0,0.0,0.4,beginner,4.0,0.0,4.0,very high,3.0,low,,high,negative
+405,AIW-0406,2026,united kingdom,government & public sector,small (1-50),sales representative,45-54,high,workflow automation agent,58.0,7.1,-6.5,advanced,0.0,79.08,7.0,moderate,6.0,high,9.0,low,positive
+406,AIW-0407,2025,singapore,energy & utilities,enterprise (1000+),financial analyst,25-34,moderate,multi-agent system,19.0,2.3,3.4,intermediate,29.0,115.27,9.0,moderate,7.0,high,8.3,low,positive
+407,AIW-0408,2024,australia,finance & banking,enterprise (1000+),sales representative,35-44,low,research & analysis agent,6.0,0.7,-3.3,beginner,14.0,14.27,4.0,very high,5.0,low,11.9,high,negative
+408,AIW-0409,2025,south africa,retail & e-commerce,medium (51-250),project manager,18-24,moderate,scheduling & admin agent,25.0,2.8,1.0,intermediate,9.0,29.79,6.0,moderate,6.0,moderate,15.1,low,neutral
+409,AIW-0410,2026,germany,finance & banking,enterprise (1000+),customer support agent,25-34,very high,multi-agent system,105.0,15.4,29.8,advanced,27.0,296.23,7.0,very high,5.0,excellent,15.1,very high,positive
+410,AIW-0411,2024,japan,technology,enterprise (1000+),data analyst,35-44,very high,data processing agent,131.0,24.7,29.2,advanced,14.0,63.4,8.0,low,8.0,high,4.0,moderate,highly positive
+411,AIW-0412,2026,mexico,finance & banking,medium (51-250),sales representative,35-44,high,workflow automation agent,15.0,3.3,3.1,intermediate,0.0,43.23,4.0,very high,5.0,high,10.4,high,negative
+412,AIW-0413,2026,pakistan,retail & e-commerce,enterprise (1000+),administrative assistant,25-34,moderate,scheduling & admin agent,45.0,3.0,15.3,advanced,32.0,50.39,9.0,high,8.0,high,5.1,moderate,positive
+413,AIW-0414,2026,germany,education,medium (51-250),teacher / trainer,45-54,low,content generation agent,4.0,2.0,0.1,advanced,18.0,,5.0,high,6.0,high,10.4,low,neutral
+414,AIW-0415,2026,india,retail & e-commerce,enterprise (1000+),teacher / trainer,25-34,high,content generation agent,8.0,1.1,6.3,beginner,17.0,73.0,8.0,high,6.0,moderate,6.6,moderate,positive
+415,AIW-0416,2025,india,telecommunications,medium (51-250),administrative assistant,35-44,very high,scheduling & admin agent,67.0,10.7,25.1,intermediate,7.0,78.0,9.0,low,7.0,moderate,5.3,high,highly positive
+416,AIW-0417,2025,france,manufacturing,small (1-50),operations manager,35-44,high,data processing agent,41.0,33.1,-3.2,intermediate,11.0,95.42,4.0,high,5.0,moderate,8.6,moderate,neutral
+417,AIW-0418,2025,japan,healthcare,medium (51-250),financial analyst,35-44,very high,research & analysis agent,101.0,4.9,22.6,intermediate,8.0,41.87,7.0,moderate,7.0,excellent,6.3,high,positive
+418,AIW-0419,2024,united states,education,enterprise (1000+),data analyst,35-44,high,multi-agent system,64.0,10.2,2.7,advanced,20.0,441.52,7.0,moderate,6.0,moderate,6.4,low,positive
+419,AIW-0420,2026,germany,consulting & professional services,small (1-50),project manager,25-34,moderate,research & analysis agent,14.0,4.1,0.9,intermediate,13.0,61.23,6.0,high,5.0,moderate,14.8,low,neutral
+420,AIW-0421,2026,united states,manufacturing,enterprise (1000+),customer support agent,18-24,high,customer service agent,77.0,21.4,24.0,expert,34.0,88.6,10.0,high,7.0,excellent,9.2,low,highly positive
+421,AIW-0422,2026,singapore,education,enterprise (1000+),sales representative,18-24,high,content generation agent,35.0,3.7,4.2,intermediate,35.0,31.37,6.0,moderate,,moderate,6.9,moderate,neutral
+422,AIW-0423,2026,india,finance & banking,medium (51-250),hr specialist,45-54,high,workflow automation agent,107.0,24.0,33.2,intermediate,7.0,77.61,5.0,moderate,5.0,moderate,7.4,moderate,positive
+423,AIW-0424,2025,south africa,retail & e-commerce,enterprise (1000+),hr specialist,35-44,low,content generation agent,9.0,1.7,5.8,intermediate,0.0,9.62,5.0,low,5.0,moderate,6.2,high,neutral
+424,AIW-0425,2026,france,consulting & professional services,medium (51-250),project manager,45-54,low,content generation agent,8.0,2.3,23.1,advanced,35.0,17.63,7.0,high,7.0,high,5.3,very high,positive
+425,AIW-0426,2026,brazil,technology,small (1-50),marketing specialist,25-34,high,multi-agent system,62.0,6.0,-8.1,intermediate,0.0,143.36,3.0,high,7.0,moderate,8.6,very high,negative
+426,AIW-0427,2024,india,education,large (251-1000),data analyst,35-44,low,research & analysis agent,3.0,1.5,-2.3,beginner,0.0,26.47,5.0,high,5.0,low,17.4,very high,negative
+427,AIW-0428,2025,united states,government & public sector,medium (51-250),software engineer,45-54,moderate,coding agent,8.0,3.0,11.5,intermediate,4.0,45.36,7.0,moderate,6.0,moderate,9.5,low,positive
+428,AIW-0429,2026,germany,healthcare,small (1-50),hr specialist,25-34,moderate,scheduling & admin agent,17.0,2.9,7.3,intermediate,8.0,11.78,6.0,very high,4.0,high,6.4,very high,neutral
+429,AIW-0430,2024,pakistan,education,small (1-50),teacher / trainer,25-34,low,content generation agent,5.0,1.5,,beginner,1.0,11.14,6.0,moderate,4.0,low,17.5,low,negative
+430,AIW-0431,2025,south africa,consulting & professional services,medium (51-250),software engineer,25-34,moderate,multi-agent system,18.0,5.9,9.3,intermediate,31.0,63.11,5.0,high,5.0,moderate,13.6,moderate,positive
+431,AIW-0432,2025,nigeria,technology,enterprise (1000+),sales representative,45-54,moderate,multi-agent system,26.0,8.0,27.4,expert,14.0,112.12,7.0,low,6.0,high,11.0,low,positive
+432,AIW-0433,2025,united states,manufacturing,enterprise (1000+),marketing specialist,35-44,high,content generation agent,26.0,4.6,7.4,intermediate,10.0,131.94,7.0,moderate,6.0,high,9.5,moderate,neutral
+433,AIW-0434,2026,brazil,energy & utilities,large (251-1000),data analyst,35-44,very high,workflow automation agent,64.0,12.3,23.9,expert,38.0,113.8,9.0,very high,8.0,high,7.9,moderate,positive
+434,AIW-0435,2025,united states,healthcare,enterprise (1000+),software engineer,25-34,high,coding agent,35.0,9.7,12.3,advanced,14.0,321.15,6.0,high,7.0,high,7.3,low,positive
+435,AIW-0436,2024,singapore,energy & utilities,large (251-1000),software engineer,18-24,moderate,coding agent,10.0,0.5,1.7,intermediate,11.0,55.23,7.0,moderate,6.0,moderate,9.9,moderate,neutral
+436,AIW-0437,2026,india,manufacturing,enterprise (1000+),product manager,25-34,high,multi-agent system,89.0,18.2,34.7,expert,58.0,234.82,10.0,low,7.0,excellent,6.0,low,highly positive
+437,AIW-0438,2024,australia,healthcare,small (1-50),healthcare administrator,25-34,high,data processing agent,38.0,12.9,21.2,intermediate,7.0,,6.0,moderate,6.0,moderate,6.7,moderate,highly positive
+438,AIW-0439,2026,india,technology,large (251-1000),software engineer,35-44,very high,coding agent,17.0,5.2,3.3,advanced,20.0,108.36,6.0,very high,9.0,excellent,4.0,high,positive
+439,AIW-0440,2024,singapore,healthcare,medium (51-250),sales representative,55+,low,multi-agent system,5.0,3.0,9.2,beginner,5.0,76.06,7.0,low,5.0,moderate,7.3,moderate,positive
+440,AIW-0441,2025,brazil,telecommunications,small (1-50),operations manager,25-34,moderate,workflow automation agent,39.0,6.9,12.4,intermediate,4.0,52.55,5.0,very high,7.0,moderate,5.2,high,neutral
+441,AIW-0442,2025,south africa,energy & utilities,medium (51-250),customer support agent,25-34,moderate,customer service agent,18.0,2.5,1.5,advanced,17.0,45.3,6.0,low,6.0,high,7.9,very high,positive
+442,AIW-0443,2025,india,healthcare,large (251-1000),product manager,35-44,low,workflow automation agent,12.0,1.3,-6.5,beginner,8.0,19.49,7.0,very high,5.0,low,10.0,low,positive
+443,AIW-0444,2026,brazil,healthcare,enterprise (1000+),data analyst,45-54,high,data processing agent,110.0,9.9,16.9,advanced,15.0,139.74,9.0,moderate,6.0,high,5.9,moderate,positive
+444,AIW-0445,2026,france,retail & e-commerce,small (1-50),customer support agent,35-44,high,customer service agent,45.0,5.3,18.5,intermediate,18.0,107.59,8.0,moderate,6.0,high,5.2,moderate,highly positive
+445,AIW-0446,2026,brazil,logistics & supply chain,medium (51-250),financial analyst,25-34,moderate,data processing agent,19.0,5.0,4.8,intermediate,23.0,38.51,5.0,moderate,4.0,high,4.1,high,neutral
+446,AIW-0447,2024,netherlands,healthcare,medium (51-250),data analyst,35-44,moderate,coding agent,14.0,2.8,-15.8,beginner,3.0,40.68,2.0,high,5.0,moderate,13.1,high,negative
+447,AIW-0448,2026,pakistan,finance & banking,large (251-1000),data analyst,25-34,very high,multi-agent system,120.0,26.0,31.8,advanced,41.0,216.04,9.0,low,7.0,excellent,12.7,low,highly positive
+448,AIW-0449,2026,mexico,manufacturing,medium (51-250),project manager,45-54,very high,multi-agent system,108.0,23.9,23.8,advanced,32.0,184.4,8.0,low,8.0,excellent,4.4,high,highly positive
+449,AIW-0450,2026,germany,education,small (1-50),teacher / trainer,35-44,low,content generation agent,4.0,0.9,19.1,beginner,15.0,14.45,7.0,high,6.0,moderate,10.2,high,neutral
+450,AIW-0451,2026,mexico,consulting & professional services,small (1-50),operations manager,35-44,moderate,workflow automation agent,46.0,16.5,18.9,advanced,39.0,49.04,,moderate,7.0,high,4.5,moderate,positive
+451,AIW-0452,2024,netherlands,telecommunications,large (251-1000),financial analyst,55+,low,workflow automation agent,8.0,0.7,15.9,intermediate,1.0,39.97,7.0,high,7.0,moderate,4.3,moderate,positive
+452,AIW-0453,2026,united arab emirates,technology,enterprise (1000+),customer support agent,25-34,high,multi-agent system,72.0,7.7,25.9,intermediate,56.0,406.99,6.0,high,5.0,moderate,7.4,very high,positive
+453,AIW-0454,2025,united kingdom,technology,medium (51-250),project manager,45-54,moderate,scheduling & admin agent,234.0,1.1,-2.7,beginner,0.0,14.74,6.0,moderate,6.0,low,3.8,high,positive
+454,AIW-0455,2026,united kingdom,healthcare,medium (51-250),data analyst,25-34,moderate,research & analysis agent,16.0,2.4,-0.4,advanced,14.0,53.02,6.0,moderate,4.0,moderate,7.0,moderate,neutral
+455,AIW-0456,2025,germany,retail & e-commerce,medium (51-250),operations manager,45-54,moderate,data processing agent,11.0,1.5,-3.4,beginner,35.0,89.69,7.0,low,4.0,moderate,5.9,moderate,neutral
+456,AIW-0457,2026,pakistan,manufacturing,medium (51-250),legal & compliance officer,55+,high,data processing agent,32.0,14.4,18.8,intermediate,9.0,164.24,6.0,moderate,6.0,high,6.3,moderate,highly positive
+457,AIW-0458,2026,india,technology,small (1-50),financial analyst,18-24,moderate,multi-agent system,35.0,9.8,18.5,intermediate,18.0,83.68,4.0,moderate,5.0,moderate,10.9,very high,positive
+458,AIW-0459,2025,india,telecommunications,small (1-50),customer support agent,45-54,moderate,customer service agent,27.0,2.7,2.5,beginner,0.0,51.12,3.0,moderate,4.0,moderate,9.9,very high,negative
+459,AIW-0460,2024,mexico,technology,small (1-50),customer support agent,25-34,moderate,customer service agent,20.0,3.3,9.9,intermediate,7.0,38.63,7.0,high,5.0,moderate,17.8,moderate,neutral
+460,AIW-0461,2026,india,healthcare,large (251-1000),healthcare administrator,25-34,low,scheduling & admin agent,8.0,1.1,3.5,beginner,,5.06,5.0,very high,6.0,low,5.8,low,positive
+461,AIW-0462,2026,nigeria,technology,medium (51-250),software engineer,55+,moderate,coding agent,14.0,2.8,16.8,intermediate,19.0,56.08,4.0,very high,4.0,moderate,6.2,high,negative
+462,AIW-0463,2025,japan,technology,small (1-50),administrative assistant,18-24,high,workflow automation agent,27.0,6.9,10.9,intermediate,1.0,55.44,4.0,high,7.0,high,7.9,very high,neutral
+463,AIW-0464,2026,united states,manufacturing,medium (51-250),data analyst,45-54,moderate,data processing agent,19.0,1.9,-4.0,beginner,16.0,20.18,3.0,moderate,4.0,low,8.2,high,neutral
+464,AIW-0465,2026,mexico,education,medium (51-250),teacher / trainer,55+,moderate,content generation agent,15.0,1.3,17.0,intermediate,9.0,32.0,8.0,very high,4.0,moderate,8.4,low,neutral
+465,AIW-0466,2026,united states,healthcare,enterprise (1000+),financial analyst,25-34,moderate,data processing agent,17.0,4.0,14.6,intermediate,7.0,43.37,7.0,very high,6.0,moderate,4.6,very high,positive
+466,AIW-0467,2026,brazil,finance & banking,small (1-50),project manager,25-34,low,workflow automation agent,8.0,0.6,4.9,intermediate,6.0,28.01,8.0,low,5.0,moderate,6.8,moderate,positive
+467,AIW-0468,2026,japan,consulting & professional services,small (1-50),hr specialist,45-54,low,scheduling & admin agent,10.0,0.6,13.6,beginner,22.0,11.45,7.0,moderate,5.0,low,5.2,moderate,positive
+468,AIW-0469,2026,united kingdom,technology,large (251-1000),financial analyst,25-34,very high,multi-agent system,150.0,26.0,39.2,advanced,41.0,294.33,9.0,high,6.0,excellent,5.6,high,highly positive
+469,AIW-0470,2026,singapore,retail & e-commerce,large (251-1000),marketing specialist,45-54,high,multi-agent system,102.0,19.8,48.3,advanced,39.0,170.56,8.0,high,7.0,high,14.9,moderate,highly positive
+470,AIW-0471,2026,nigeria,education,large (251-1000),operations manager,25-34,moderate,data processing agent,18.0,9.7,22.9,advanced,37.0,42.68,10.0,low,9.0,excellent,6.5,moderate,highly positive
+471,AIW-0472,2026,mexico,retail & e-commerce,large (251-1000),project manager,45-54,high,multi-agent system,37.0,17.9,3.8,advanced,3.0,93.64,7.0,high,6.0,excellent,9.9,moderate,positive
+472,AIW-0473,2025,nigeria,healthcare,enterprise (1000+),data analyst,25-34,high,workflow automation agent,23.0,5.6,16.2,beginner,11.0,62.19,6.0,high,5.0,moderate,9.6,high,neutral
+473,AIW-0474,2026,germany,finance & banking,medium (51-250),customer support agent,35-44,moderate,customer service agent,43.0,6.4,24.8,advanced,17.0,49.97,7.0,high,8.0,high,8.0,moderate,positive
+474,AIW-0475,2025,australia,technology,medium (51-250),hr specialist,45-54,moderate,content generation agent,8.0,1.3,-3.5,beginner,0.0,22.17,8.0,high,4.0,low,16.3,moderate,neutral
+475,AIW-0476,2026,canada,logistics & supply chain,medium (51-250),content writer / editor,55+,low,multi-agent system,6.0,1.7,-6.3,beginner,11.0,37.13,5.0,moderate,4.0,low,15.1,high,negative
+476,AIW-0477,2024,australia,education,large (251-1000),customer support agent,45-54,low,customer service agent,13.0,1.7,-3.9,beginner,13.0,33.36,2.0,high,3.0,low,15.5,high,negative
+477,AIW-0478,2026,france,finance & banking,small (1-50),hr specialist,25-34,moderate,workflow automation agent,16.0,1.6,-4.1,intermediate,12.0,38.84,9.0,low,6.0,moderate,8.4,moderate,positive
+478,AIW-0479,2025,india,retail & e-commerce,medium (51-250),sales representative,18-24,low,content generation agent,7.0,1.8,-5.2,intermediate,11.0,9.38,5.0,high,4.0,moderate,11.8,moderate,neutral
+479,AIW-0480,2025,pakistan,telecommunications,enterprise (1000+),software engineer,55+,moderate,coding agent,11.0,1.8,16.2,intermediate,21.0,62.86,6.0,moderate,5.0,low,8.5,moderate,positive
+480,AIW-0481,2025,france,logistics & supply chain,medium (51-250),sales representative,35-44,low,content generation agent,3.0,0.5,7.9,beginner,3.0,10.91,5.0,high,2.0,low,13.6,high,neutral
+481,AIW-0482,2026,france,technology,large (251-1000),administrative assistant,35-44,high,content generation agent,37.0,9.4,23.4,intermediate,13.0,96.1,6.0,moderate,7.0,high,6.4,very high,positive
+482,AIW-0483,2024,united arab emirates,healthcare,enterprise (1000+),healthcare administrator,45-54,no usage,no agent,0.0,0.0,5.2,beginner,2.0,0.0,4.0,high,3.0,low,,low,negative
+483,AIW-0484,2025,united kingdom,retail & e-commerce,enterprise (1000+),project manager,35-44,moderate,scheduling & admin agent,22.0,3.6,8.3,intermediate,13.0,15.77,8.0,moderate,6.0,moderate,7.6,low,positive
+484,AIW-0485,2025,united kingdom,technology,medium (51-250),software engineer,35-44,very high,coding agent,26.0,10.7,14.8,intermediate,7.0,110.63,7.0,moderate,5.0,moderate,14.5,high,positive
+485,AIW-0486,2026,india,education,small (1-50),customer support agent,25-34,moderate,customer service agent,30.0,3.0,-11.1,advanced,,41.21,8.0,high,5.0,high,4.9,moderate,positive
+486,AIW-0487,2025,india,retail & e-commerce,medium (51-250),financial analyst,35-44,high,research & analysis agent,24.0,6.5,10.6,advanced,25.0,55.09,8.0,high,7.0,high,10.6,moderate,positive
+487,AIW-0488,2025,india,consulting & professional services,enterprise (1000+),financial analyst,25-34,high,multi-agent system,42.0,9.0,6.6,advanced,17.0,2710.65,9.0,high,5.0,high,9.8,moderate,positive
+488,AIW-0489,2026,germany,energy & utilities,medium (51-250),operations manager,18-24,moderate,scheduling & admin agent,30.0,3.1,14.4,intermediate,31.0,21.48,7.0,moderate,9.0,high,5.8,low,positive
+489,AIW-0490,2024,canada,finance & banking,medium (51-250),operations manager,35-44,low,workflow automation agent,7.0,0.6,-10.2,intermediate,5.0,20.32,9.0,high,7.0,low,10.6,low,neutral
+490,AIW-0491,2025,netherlands,finance & banking,large (251-1000),customer support agent,,moderate,customer service agent,20.0,1.7,5.9,intermediate,11.0,22.8,6.0,moderate,2.0,low,18.2,moderate,neutral
+491,AIW-0492,2024,united states,technology,medium (51-250),software engineer,25-34,moderate,multi-agent system,37.0,9.6,6.5,beginner,10.0,166.37,7.0,very high,7.0,moderate,9.8,high,positive
+492,AIW-0493,2024,united kingdom,retail & e-commerce,large (251-1000),project manager,25-34,moderate,scheduling & admin agent,18.0,2.5,9.7,beginner,1.0,19.69,9.0,moderate,5.0,moderate,6.7,low,positive
+493,AIW-0494,2024,germany,education,small (1-50),sales representative,25-34,low,workflow automation agent,4.0,29.5,-17.2,intermediate,12.0,26.84,6.0,moderate,4.0,low,16.8,low,neutral
+494,AIW-0495,2026,brazil,education,large (251-1000),operations manager,45-54,moderate,scheduling & admin agent,19.0,7.8,23.8,intermediate,17.0,47.3,6.0,high,5.0,high,4.9,high,positive
+495,AIW-0496,2025,india,technology,large (251-1000),software engineer,35-44,high,research & analysis agent,19.0,7.2,14.5,expert,45.0,71.22,7.0,moderate,8.0,high,10.0,low,positive
+496,AIW-0497,2024,japan,education,small (1-50),financial analyst,25-34,moderate,research & analysis agent,12.0,1.8,-2.3,intermediate,4.0,25.68,6.0,high,3.0,moderate,8.0,moderate,negative
+497,AIW-0498,2024,united states,retail & e-commerce,large (251-1000),customer support agent,25-34,low,customer service agent,6.0,1.3,-0.8,intermediate,4.0,17.38,6.0,very high,5.0,high,4.7,low,positive
+498,AIW-0499,2026,france,healthcare,enterprise (1000+),healthcare administrator,25-34,high,multi-agent system,28.0,9.6,36.6,advanced,8.0,100.58,7.0,very high,7.0,excellent,6.7,moderate,positive
+499,AIW-0500,2025,japan,manufacturing,small (1-50),marketing specialist,45-54,low,content generation agent,9.0,2.6,1.3,intermediate,0.0,12.01,6.0,low,5.0,moderate,9.5,moderate,positive
+500,AIW-0501,2025,united states,education,small (1-50),data analyst,25-34,high,research & analysis agent,44.0,15.8,8.0,intermediate,20.0,69.61,7.0,moderate,6.0,high,6.9,moderate,positive
+501,AIW-0502,2025,brazil,technology,medium (51-250),marketing specialist,35-44,moderate,research & analysis agent,12.0,3.6,2.7,intermediate,5.0,56.8,5.0,high,5.0,high,11.0,low,neutral
+502,AIW-0503,2025,canada,finance & banking,enterprise (1000+),financial analyst,18-24,high,multi-agent system,71.0,10.6,32.0,advanced,37.0,193.56,10.0,very high,5.0,high,8.5,low,highly positive
+503,AIW-0504,2026,canada,finance & banking,medium (51-250),product manager,25-34,high,research & analysis agent,43.0,15.0,36.5,intermediate,15.0,135.25,9.0,very high,6.0,moderate,13.1,low,positive
+504,AIW-0505,2025,singapore,telecommunications,enterprise (1000+),content writer / editor,25-34,high,content generation agent,80.0,4.5,17.4,advanced,0.0,121.72,6.0,moderate,5.0,moderate,4.5,moderate,positive
+505,AIW-0506,2026,netherlands,energy & utilities,large (251-1000),data analyst,35-44,moderate,data processing agent,26.0,4.3,15.4,intermediate,17.0,51.58,6.0,moderate,6.0,high,5.8,moderate,positive
+506,AIW-0507,2024,united states,retail & e-commerce,medium (51-250),operations manager,35-44,moderate,workflow automation agent,12.0,9.3,-32.4,beginner,27.0,28.43,7.0,high,4.0,moderate,8.0,moderate,positive
+507,AIW-0508,2026,united kingdom,retail & e-commerce,large (251-1000),marketing specialist,55+,high,data processing agent,24.0,4.6,18.8,advanced,39.0,57.72,9.0,moderate,7.0,excellent,5.7,low,highly positive
+508,AIW-0509,2026,france,retail & e-commerce,large (251-1000),customer support agent,35-44,high,multi-agent system,,5.3,12.6,intermediate,0.0,257.1,7.0,low,7.0,high,7.0,very high,positive
+509,AIW-0510,2024,united states,healthcare,small (1-50),product manager,45-54,high,content generation agent,15.0,7.1,7.6,beginner,0.0,133.54,4.0,high,2.0,low,17.5,low,negative
+510,AIW-0511,2024,germany,consulting & professional services,enterprise (1000+),hr specialist,25-34,low,content generation agent,8.0,2.3,-3.3,beginner,30.0,13.3,7.0,moderate,4.0,low,12.0,moderate,neutral
+511,AIW-0512,2025,united kingdom,telecommunications,enterprise (1000+),marketing specialist,45-54,moderate,content generation agent,11.0,3.0,-2.1,intermediate,10.0,72.06,5.0,very high,5.0,moderate,67.2,very high,neutral
+512,AIW-0513,2025,india,manufacturing,small (1-50),content writer / editor,35-44,high,content generation agent,22.0,5.4,7.0,intermediate,0.0,54.35,7.0,moderate,4.0,moderate,13.3,high,positive
+513,AIW-0514,2024,united states,technology,enterprise (1000+),sales representative,45-54,moderate,content generation agent,10.0,1.7,-13.1,intermediate,17.0,28.4,4.0,moderate,4.0,moderate,13.2,low,neutral
+514,AIW-0515,2024,united states,logistics & supply chain,enterprise (1000+),financial analyst,55+,high,research & analysis agent,18.0,4.0,12.4,intermediate,,70.07,7.0,low,4.0,moderate,5.7,low,positive
+515,AIW-0516,2026,germany,manufacturing,medium (51-250),product manager,45-54,moderate,research & analysis agent,11.0,,15.6,advanced,23.0,26.87,5.0,high,3.0,high,13.5,low,neutral
+516,AIW-0517,2026,netherlands,consulting & professional services,large (251-1000),customer support agent,45-54,high,customer service agent,104.0,26.0,32.1,advanced,,139.03,7.0,low,5.0,high,7.3,high,highly positive
+517,AIW-0518,2026,australia,manufacturing,enterprise (1000+),hr specialist,35-44,moderate,content generation agent,11.0,0.9,1.7,intermediate,0.0,76.0,5.0,very high,5.0,moderate,15.8,high,negative
+518,AIW-0519,2026,south africa,telecommunications,enterprise (1000+),sales representative,35-44,moderate,multi-agent system,24.0,6.1,9.4,intermediate,3.0,133.26,7.0,moderate,4.0,moderate,8.9,high,neutral
+519,AIW-0520,2025,united states,technology,small (1-50),sales representative,45-54,moderate,content generation agent,21.0,2.3,6.1,intermediate,,37.9,8.0,high,6.0,moderate,7.5,high,positive
+520,AIW-0521,2026,brazil,retail & e-commerce,small (1-50),marketing specialist,25-34,moderate,content generation agent,8.0,5.3,0.7,beginner,0.0,31.37,7.0,low,4.0,low,7.8,high,positive
+521,AIW-0522,2025,india,education,medium (51-250),product manager,35-44,moderate,content generation agent,13.0,5.2,10.4,intermediate,19.0,28.71,7.0,moderate,5.0,moderate,5.1,moderate,highly positive
+522,AIW-0523,2025,pakistan,telecommunications,medium (51-250),financial analyst,25-34,moderate,research & analysis agent,10.0,1.7,0.4,intermediate,1.0,67.56,7.0,moderate,5.0,low,12.2,high,neutral
